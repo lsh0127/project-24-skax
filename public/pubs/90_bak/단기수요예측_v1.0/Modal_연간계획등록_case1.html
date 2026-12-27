@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                본문
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+                <!-- modal :  -->
+                <div class="dimmed">
+                  <div class="modal xs">
+                    <div class="cmnHeader modalHeader">
+                      <div class="cmnHeaderTitleArea">
+                        <h1 class="cmnHeaderTitle">연간 계획 등록</h1>
+                      </div>
+                      <div class="cmnHeaderSideArea">
+                        <div class="buttons">
+                          <button type="button" class="button iconOnly buttonClose">팝업 닫기</button>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <!-- modalBody : 본문 -->
+                    <div class="modalBody">
+                      <!-- case 1 : 기등록된 파일이 있을 경우 ============================== -->
+                      <dl class="dlist type5 tableFixed dt20per">
+                        <div class="row">
+                          <dt>파일명</dt>
+                          <dd><span class="itemFile basic xlsx">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트.xlsx</span></dd>
+                        </div>
+                        <div class="row">
+                          <dt>등록자</dt>
+                          <dd>홍길동 (PMO2팀)</dd>
+                        </div>
+                        <div class="row">
+                          <dt>등록일시</dt>
+                          <dd>2026-05-11 14:20</dd>
+                        </div>
+                        <div class="row">
+                          <dt>파일 다운로드</dt>
+                          <dd><button type="button" class="button outlined sm assistive iconPre buttonDownload">다운로드</button></dd>
+                        </div>
+                      </dl>
+                      <!-- case 1 : 기등록된 파일이 있을 경우 ============================== -->
+                    </div>
+                    <!-- //modalBody : 본문 -->
+
+                    <div class="modalFooter">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined xl">취소</button>
+                        <button type="button" class="button primary solid xl">새 파일 업로드</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- //modal :  -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+</html>

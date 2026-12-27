@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader xl">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">리소스 관리</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyMainResource">
+                  <section class="section">
+                    <!-- loading -->
+                    <div class="nodataBox typeLoading caseOverlap">
+                      <div class="innerBody">
+                        <span class="title icon1"><strong class="fontPrimary">리소스데이터를 불러오는 중</strong>입니다</span>
+                        <div class="rotationMotionItem type3">
+                          <ul>
+                            <li class="isFin">
+                              <div class="inner">
+                                <span class="rotatingText">프로젝트 투입 계획을 불러오고 있어요</span>
+                              </div>
+                            </li>
+                            <li class="isIng">
+                              <div class="inner">
+                                <span class="rotatingText">가용 인력 M/M을 계산하고 있어요</span>
+                              </div>
+                            </li>
+                            <li class="isWait">
+                              <div class="inner">
+                                <span class="rotatingText">인력별 보기 데이터를 준비하고 있어요</span>
+                              </div>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- //loading -->
+
+                    <div class="cards wrapper">
+                      <!-- container : 당해년도 연간 추정 BR/UR -->
+                      <div class="cardContainer border borderPrimary">
+                        <div class="cmnHeader cardContainerHeader swiperHeader">
+                          <div class="cmnHeaderTitleArea">
+                            <h3 class="cmnHeaderTitle">당해년도 연간 추정 BR/UR</h3>
+                          </div>
+                        </div>
+                        <div class="cardContainerBody">
+                          <div class="cardInfor typeBrData row border bg">
+                            <div class="itemHeader">
+                              <div class="titleArea">
+                                <strong class="title">Cloud Tech 본부</strong>
+                              </div>
+                            </div>
+                            <div class="itemBody">
+                              <div class="dataArea">
+                                <dl class="dlist">
+                                  <div class="row">
+                                    <dt>계획비</dt>
+                                    <dd><span class="rateIndex isUp">1.6%</span></dd>
+                                  </div>
+                                  <div class="row">
+                                    <dt>전년비</dt>
+                                    <dd><span class="rateIndex isDown">2.1%</span></dd>
+                                  </div>
+                                  <div class="row">
+                                    <dt>전월비</dt>
+                                    <dd><span class="rateIndex isUp">0.8%</span></dd>
+                                  </div>
+                                </dl>
+                              </div>
+                              <div class="totalArea">
+                                <dl class="dlist">
+                                  <div class="row total">
+                                    <dt class="blind">BR</dt>
+                                    <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                  </div>
+                                  <div class="row total">
+                                    <dt class="blind">UR</dt>
+                                    <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                  </div>
+                                </dl>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //container : 당해년도 연간 추정 BR/UR -->
+                    </div>
+                  </section>
+                </div>
+                <!-- //bodyContents -->
+
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+ </html>

@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader xl">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">FAQ</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyBoard">
+                  <section class="section type2">
+                    <div class="tables">
+                      <div class="cmnHeader tableHeader">
+                        <div class="cmnHeaderTitleArea">
+                          <h2 class="cmnHeaderTitle">전체 목록</h2>
+                          <span class="textCountItem">총<span class="count"><em class="num primary">100</em>건</span></span>
+                        </div>
+                        <div class="cmnHeaderSideArea">
+                          <div class="fieldsetItems row typeSearch">
+                            <div class="fieldsetItem">
+                              <label class="title blind">검색</label>
+                              <div class="fieldBox md">
+                                <div class="inputBox">
+                                  <input type="text" placeholder="검색어를 입력하세요.">
+                                  <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                </div>
+                                <div class="sideArea">
+                                  <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="accordions type1 typeFaq toggleAll" data-ui="accordions">
+                        <!-- accordion item -->
+                        <div class="accordion faqItem">
+                          <div class="accordionHeader faqItemHeader">
+                            <div class="titleArea">
+                              <strong class="faqItemTitle"><span class="innerText">스마트팩토리 AI 통합 플랫폼 도입 시, 기존 레거시 설비와 데이터 연동은 어떻게 하나요?</span></strong>
+                            </div>
+                            <div class="sideArea">
+                              <button type="button" data-ui="accordionTrigger" class="buttonAccordion"><span class="labelText" data-ui="accordionTriggerLabel"></span></button>
+                            </div>
+                          </div>
+                          <div class="accordionBody faqItemBody">
+                            <div class="faqItemRow">
+                              <div class="faqItemCon bg">
+                                <p class="faqItemText">스마트팩토리 AI 통합 플랫폼은 기존 생산 현장의 인프라 변경을 최소화하면서 유연하고 안전한 데이터 연동을 지원하도록 설계되었습니다. 구체적인 연동 방식 및 지원 규격은 다음과 같습니다.<br />표준 네트워크 통신을 지원하지 않는 구형 설비(노후 CNC 기기, 아날로그 센서 등)의 경우, 전용 엣지 통신 게이트웨이(Edge Gateway)를 활용합니다. 아날로그 신호를 디지털 데이터로 변환한 후 플랫폼으로 안전하게 전송하며, 이 과정에서 SECS/GEM 및 RS-232/485 직렬 통신 기술도 완벽하게 지원합니다.<br />모든 데이터 송수신 구간에는 최신 TLS 암호화 알고리즘이 적용됩니다. 또한 기업 내부의 망분리 규제를 준수하기 위해 폐쇄망 인프라에서도 안전한 연동이 가능하도록 단방향 보안 게이트웨이 연동 아키텍처 옵션을 제공합니다. 각 설비 제조사(Vendor)별 상세 인터페이스 맵핑 테이블과 사내 네트워크 방화벽 인바운드/아웃바운드 포트 허용 기준은 하단의 첨부파일을 참고해 주시기 바랍니다.</p>
+                              </div>
+                            </div>
+                            <div class="faqItemRow">
+                              <div class="cmnHeader tableHeader">
+                                <div class="cmnHeaderTitleArea">
+                                  <strong class="cmnHeaderTitle">첨부 파일</strong>
+                                  <span class="textCountItem"><span class="count"><em class="num primary">4</em>건</span></span>
+                                </div>
+                              </div>
+                              <div class="faqItemCon bg">
+                                <ul class="itemFileBoxList row step5">
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- //accordion item -->
+                        <!-- accordion item -->
+                        <div class="accordion faqItem">
+                          <div class="accordionHeader faqItemHeader">
+                            <div class="titleArea">
+                              <strong class="faqItemTitle"><span class="innerText">스마트팩토리 AI 통합 플랫폼 도입 시, 기존 레거시 설비와 데이터 연동은 어떻게 하나요? 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span></strong>
+                            </div>
+                            <div class="sideArea">
+                              <button type="button" data-ui="accordionTrigger" class="buttonAccordion"><span class="labelText" data-ui="accordionTriggerLabel"></span></button>
+                            </div>
+                          </div>
+                          <div class="accordionBody faqItemBody">
+                            <div class="faqItemRow">
+                              <div class="faqItemCon bg">
+                                <p class="faqItemText">스마트팩토리 AI 통합 플랫폼은 기존 생산 현장의 인프라 변경을 최소화하면서 유연하고 안전한 데이터 연동을 지원하도록 설계되었습니다. 구체적인 연동 방식 및 지원 규격은 다음과 같습니다.<br />표준 네트워크 통신을 지원하지 않는 구형 설비(노후 CNC 기기, 아날로그 센서 등)의 경우, 전용 엣지 통신 게이트웨이(Edge Gateway)를 활용합니다. 아날로그 신호를 디지털 데이터로 변환한 후 플랫폼으로 안전하게 전송하며, 이 과정에서 SECS/GEM 및 RS-232/485 직렬 통신 기술도 완벽하게 지원합니다.<br />모든 데이터 송수신 구간에는 최신 TLS 암호화 알고리즘이 적용됩니다. 또한 기업 내부의 망분리 규제를 준수하기 위해 폐쇄망 인프라에서도 안전한 연동이 가능하도록 단방향 보안 게이트웨이 연동 아키텍처 옵션을 제공합니다. 각 설비 제조사(Vendor)별 상세 인터페이스 맵핑 테이블과 사내 네트워크 방화벽 인바운드/아웃바운드 포트 허용 기준은 하단의 첨부파일을 참고해 주시기 바랍니다.</p>
+                              </div>
+                            </div>
+                            <div class="faqItemRow">
+                              <div class="cmnHeader tableHeader">
+                                <div class="cmnHeaderTitleArea">
+                                  <strong class="cmnHeaderTitle">첨부 파일</strong>
+                                  <span class="textCountItem"><span class="count"><em class="num primary">4</em>건</span></span>
+                                </div>
+                              </div>
+                              <div class="faqItemCon bg">
+                                <ul class="itemFileBoxList row step5">
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- //accordion item -->
+                         <!-- accordion item -->
+                        <div class="accordion faqItem">
+                          <div class="accordionHeader faqItemHeader">
+                            <div class="titleArea">
+                              <strong class="faqItemTitle"><span class="innerText">스마트팩토리 AI 통합 플랫폼 도입 시, 기존 레거시 설비와 데이터 연동은 어떻게 하나요?</span></strong>
+                            </div>
+                            <div class="sideArea">
+                              <button type="button" data-ui="accordionTrigger" class="buttonAccordion"><span class="labelText" data-ui="accordionTriggerLabel"></span></button>
+                            </div>
+                          </div>
+                          <div class="accordionBody faqItemBody">
+                            <div class="faqItemRow">
+                              <div class="faqItemCon bg">
+                                <p class="faqItemText">스마트팩토리 AI 통합 플랫폼은 기존 생산 현장의 인프라 변경을 최소화하면서 유연하고 안전한 데이터 연동을 지원하도록 설계되었습니다. 구체적인 연동 방식 및 지원 규격은 다음과 같습니다.<br />표준 네트워크 통신을 지원하지 않는 구형 설비(노후 CNC 기기, 아날로그 센서 등)의 경우, 전용 엣지 통신 게이트웨이(Edge Gateway)를 활용합니다. 아날로그 신호를 디지털 데이터로 변환한 후 플랫폼으로 안전하게 전송하며, 이 과정에서 SECS/GEM 및 RS-232/485 직렬 통신 기술도 완벽하게 지원합니다.<br />모든 데이터 송수신 구간에는 최신 TLS 암호화 알고리즘이 적용됩니다. 또한 기업 내부의 망분리 규제를 준수하기 위해 폐쇄망 인프라에서도 안전한 연동이 가능하도록 단방향 보안 게이트웨이 연동 아키텍처 옵션을 제공합니다. 각 설비 제조사(Vendor)별 상세 인터페이스 맵핑 테이블과 사내 네트워크 방화벽 인바운드/아웃바운드 포트 허용 기준은 하단의 첨부파일을 참고해 주시기 바랍니다.</p>
+                              </div>
+                            </div>
+                            <div class="faqItemRow">
+                              <div class="cmnHeader tableHeader">
+                                <div class="cmnHeaderTitleArea">
+                                  <strong class="cmnHeaderTitle">첨부 파일</strong>
+                                  <span class="textCountItem"><span class="count"><em class="num primary">4</em>건</span></span>
+                                </div>
+                              </div>
+                              <div class="faqItemCon bg">
+                                <ul class="itemFileBoxList row step5">
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- //accordion item -->
+                         <!-- accordion item -->
+                        <div class="accordion faqItem">
+                          <div class="accordionHeader faqItemHeader">
+                            <div class="titleArea">
+                              <strong class="faqItemTitle"><span class="innerText">스마트팩토리 AI 통합 플랫폼 도입 시, 기존 레거시 설비와 데이터 연동은 어떻게 하나요?</span></strong>
+                            </div>
+                            <div class="sideArea">
+                              <button type="button" data-ui="accordionTrigger" class="buttonAccordion"><span class="labelText" data-ui="accordionTriggerLabel"></span></button>
+                            </div>
+                          </div>
+                          <div class="accordionBody faqItemBody">
+                            <div class="faqItemRow">
+                              <div class="faqItemCon bg">
+                                <p class="faqItemText">스마트팩토리 AI 통합 플랫폼은 기존 생산 현장의 인프라 변경을 최소화하면서 유연하고 안전한 데이터 연동을 지원하도록 설계되었습니다. 구체적인 연동 방식 및 지원 규격은 다음과 같습니다.<br />표준 네트워크 통신을 지원하지 않는 구형 설비(노후 CNC 기기, 아날로그 센서 등)의 경우, 전용 엣지 통신 게이트웨이(Edge Gateway)를 활용합니다. 아날로그 신호를 디지털 데이터로 변환한 후 플랫폼으로 안전하게 전송하며, 이 과정에서 SECS/GEM 및 RS-232/485 직렬 통신 기술도 완벽하게 지원합니다.<br />모든 데이터 송수신 구간에는 최신 TLS 암호화 알고리즘이 적용됩니다. 또한 기업 내부의 망분리 규제를 준수하기 위해 폐쇄망 인프라에서도 안전한 연동이 가능하도록 단방향 보안 게이트웨이 연동 아키텍처 옵션을 제공합니다. 각 설비 제조사(Vendor)별 상세 인터페이스 맵핑 테이블과 사내 네트워크 방화벽 인바운드/아웃바운드 포트 허용 기준은 하단의 첨부파일을 참고해 주시기 바랍니다.</p>
+                              </div>
+                            </div>
+                            <div class="faqItemRow">
+                              <div class="cmnHeader tableHeader">
+                                <div class="cmnHeaderTitleArea">
+                                  <strong class="cmnHeaderTitle">첨부 파일</strong>
+                                  <span class="textCountItem"><span class="count"><em class="num primary">4</em>건</span></span>
+                                </div>
+                              </div>
+                              <div class="faqItemCon bg">
+                                <ul class="itemFileBoxList row step5">
+                                  <li>
+                                    <div class="itemFileBox2 iconFile border">
+                                      <div class="fileArea">
+                                        <div class="innerRow">
+                                          <span class="file">AI index 2025 주요내용과 시사점을 담은 Report 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                          <span class="fileExtension">.xlsx</span>
+                                        </div>
+                                      </div>
+                                      <div class="sideArea">
+                                        <div class="buttons">
+                                          <button type="button" class="button iconOnly buttonDownload">다운로드</button>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- //accordion item -->
+                      </div>
+                    </div>
+                  </section>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+
+<script>
+// onload
+window.addEventListener('DOMContentLoaded', () => {
+  // Accordion
+  Accordion.init();
+});
+</script>
+</html>

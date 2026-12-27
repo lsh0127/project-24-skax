@@ -1,0 +1,1184 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader lg">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">프로젝트 정보</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents">
+                  본문
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+      
+      <!-- panel : panelRight -->
+      <!-- ==============================
+        #상태
+          - open  : .panel.isOpen
+          - close : .panel.isCollapsed
+      ============================== -->
+      <div class="panel panelRight panelAiChat typeBr" id="panelAiChat">
+        <!-- panelHandleArea-->
+        <div class="panelHandleArea">
+          <div class="panelToggleButtonArea">
+            <div class="buttons top">
+              <button type="button" class="button iconOnly buttonAichatOpen" data-panel-target="panelAiChat" data-panel-action="open">AI Chat 열기</button>
+            </div>
+          </div>
+          <div class="resizeHandle"></div>
+        </div>
+        <!-- //panelHandleArea-->
+
+        <div class="panelContainer">
+          <div class="cmnHeader panelHeader border">
+            <div class="cmnHeaderTitleArea">
+              <div class="badgeAi">
+                <div class="inner">
+                  <span class="text icon">AI</span>
+                </div>
+              </div>
+              <strong class="cmnHeaderTitle">BR추정치 브리핑</strong>
+            </div>
+            <div class="cmnHeaderSideArea">
+              <div class="buttons">
+                <button type="button" class="button iconOnly buttonPanelClose" data-panel-target="panelAiChat" data-panel-action="close">AI Chat 닫기</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- panelBody -->
+          <div class="panelBody">
+            <!-- panel 본문 -->
+            <div class="innerBody">
+              <section class="chatWrap">
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol"></p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="card type2 flex1">
+                        <div class="cmnHeader md">
+                          <div class="cmnHeaderTitleArea">
+                            <strong class="cmnHeaderTitle sm">감소 요인 상세 분석</strong>
+                            <span class="cmnHeaderTextUnit2">(명)</span>
+                          </div>
+                        </div>
+                        <div class="fluctuationDetailArea">
+                          <div class="fluctuationDetailHeader">
+                            <div class="mainArea">
+                              <span class="title">감소 요인</span>
+                            </div>
+                            <div class="subArea">
+                              <span class="rateIndex isDown">2%</span>
+                            </div>
+                          </div>
+                          <div class="fluctuationDetailBody">
+                            <div class="group">
+                              <div class="groupHeader">
+                                <div class="mainArea">
+                                  <span class="title">착수 지연</span>
+                                </div>
+                                <div class="subArea">
+                                  <span class="rateIndex isDown">2%</span>
+                                </div>
+                              </div>
+                              <div class="groupBody">
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">SKHy Cloud & AI Transformaiton</span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isDown">2%</span>
+                                  </div>
+                                </div>
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">KT 26년 Neocloud GPUaaS 서비스 보안솔루션 사업 등 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isDown">2%</span>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="group">
+                              <div class="groupHeader">
+                                <div class="mainArea">
+                                  <span class="title">사업 지연</span>
+                                </div>
+                                <div class="subArea">
+                                  <span class="rateIndex isDown">2%</span>
+                                </div>
+                              </div>
+                              <div class="groupBody">
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">SKHy Cloud & AI Transformaiton</span>
+                                    <span class="textCountItem more"><span class="count">외 4건</span></span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isDown">2%</span>
+                                  </div>
+                                </div>
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">KT 26년 Neocloud GPUaaS 서비스 보안솔루션 사업 등 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                    <span class="textCountItem more"><span class="count">외 4건</span></span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isDown">2%</span>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="group">
+                              <div class="groupHeader">
+                                <div class="mainArea">
+                                  <span class="title">사업 취소</span>
+                                </div>
+                                <div class="subArea">
+                                  <span class="rateIndex isDown">2%</span>
+                                </div>
+                              </div>
+                              <div class="groupBody">
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">SKHy Cloud & AI Transformaiton</span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isDown">2%</span>
+                                  </div>
+                                </div>
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">KT 26년 Neocloud GPUaaS 서비스 보안솔루션 사업 등 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isDown">2%</span>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="group">
+                              <div class="groupHeader">
+                                <div class="mainArea">
+                                  <span class="title">요인 4</span>
+                                </div>
+                                <div class="subArea">
+                                  <span class="rateIndex isDown">2%</span>
+                                </div>
+                              </div>
+                              <div class="groupBody">
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">SKHy Cloud & AI Transformaiton</span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isDown">2%</span>
+                                  </div>
+                                </div>
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">KT 26년 Neocloud GPUaaS 서비스 보안솔루션 사업 등 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isDown">2%</span>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="card type2 flex1">
+                        <div class="cmnHeader md">
+                          <div class="cmnHeaderTitleArea">
+                            <strong class="cmnHeaderTitle sm">증가 요인 상세 분석</strong>
+                            <span class="cmnHeaderTextUnit2">(명)</span>
+                          </div>
+                        </div>
+                        <div class="fluctuationDetailArea">
+                          <div class="fluctuationDetailHeader">
+                            <div class="mainArea">
+                              <span class="title">증가 요인</span>
+                            </div>
+                            <div class="subArea">
+                              <span class="rateIndex isUp">2%</span>
+                            </div>
+                          </div>
+                          <div class="fluctuationDetailBody">
+                            <div class="group">
+                              <div class="groupHeader">
+                                <div class="mainArea">
+                                  <span class="title">신규 추가</span>
+                                </div>
+                                <div class="subArea">
+                                  <span class="rateIndex isUp">2%</span>
+                                </div>
+                              </div>
+                              <div class="groupBody">
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">SKHy Cloud & AI Transformaiton</span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isUp">2%</span>
+                                  </div>
+                                </div>
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">KT 26년 Neocloud GPUaaS 서비스 보안솔루션 사업 등 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isUp">2%</span>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="group">
+                              <div class="groupHeader">
+                                <div class="mainArea">
+                                  <span class="title">규모 증가</span>
+                                </div>
+                                <div class="subArea">
+                                  <span class="rateIndex isUp">2%</span>
+                                </div>
+                              </div>
+                              <div class="groupBody">
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">SKHy Cloud & AI Transformaiton</span>
+                                    <span class="textCountItem more"><span class="count">외 4건</span></span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isUp">2%</span>
+                                  </div>
+                                </div>
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">KT 26년 Neocloud GPUaaS 서비스 보안솔루션 사업 등 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                    <span class="textCountItem more"><span class="count">외 4건</span></span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isUp">2%</span>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="group">
+                              <div class="groupHeader">
+                                <div class="mainArea">
+                                  <span class="title">요인 4</span>
+                                </div>
+                                <div class="subArea">
+                                  <span class="rateIndex isUp">2%</span>
+                                </div>
+                              </div>
+                              <div class="groupBody">
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">SKHy Cloud & AI Transformaiton</span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isUp">2%</span>
+                                  </div>
+                                </div>
+                                <div class="innerRow">
+                                  <div class="mainArea">
+                                    <span class="textBullet dot">KT 26년 Neocloud GPUaaS 서비스 보안솔루션 사업 등 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+                                  </div>
+                                  <div class="subArea">
+                                    <span class="rateIndex isUp">2%</span>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">선택 적용</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">아래 역할을 삭제할까요?<br />배정 취소할 경우 역할은 남아있지만 배정된 인력 정보는 삭제되며, 미배정 상태로 전환됩니다.</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="card type2">
+                        <div class="simpleRoleInfo">
+                          <div class="row">
+                            <span class="badge manState case9">가용</span>
+                            <span class="text part">단위 개발자</span>
+                            <span class="text name">최이름</span>
+                          </div>
+                          <div class="row">
+                            <span class="badge manState case9">가용</span>
+                            <span class="text part">디자인PL</span>
+                            <span class="text name">박이름</span>
+                          </div>
+                          <div class="row">
+                            <span class="badge manState case9">가용</span>
+                            <span class="text part">UX기획자</span>
+                            <span class="text name">TBD</span>
+                          </div>
+                          <div class="row">
+                            <span class="badge manState case9">가용</span>
+                            <span class="text part">디자인PL</span>
+                            <span class="text name">박이름</span>
+                          </div>
+                          <div class="row">
+                            <span class="badge manState case9">가용</span>
+                            <span class="text part">UX기획자</span>
+                            <span class="text name">TBD</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">배정 취소</button>
+                        <button type="button" class="button assistive outlined md round">취소</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">배정 취소</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">'{역할}'에 대해 AI로 추천된 전체 인력입니다.</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="card type1 flex1">
+                        <div class="rotationMotionItem type1">
+                          <ul>
+                            <li class="isIng">
+                              <div class="inner">
+                                <span class="rotatingText">생성형 AI 서비스를 시작하고 있어요</span>
+                              </div>
+                            </li>
+                            <li class="isWait">
+                              <div class="inner">
+                                <span class="rotatingText">요청 조건을 분석하고 있어요</span>
+                              </div>
+                            </li>
+                            <li class="isWait">
+                              <div class="inner">
+                                <span class="rotatingText">역할별로 인재를 찾고 있어요</span>
+                              </div>
+                            </li>
+                            <li class="isWait">
+                              <div class="inner">
+                                <span class="rotatingText">검색을 진행 하고 있어요</span>
+                              </div>
+                            </li>
+                            <li class="isWait">
+                              <div class="inner">
+                                <span class="rotatingText">AI 의견을 물어보고 있어요</span>
+                              </div>
+                            </li>
+                            <li class="isWait">
+                              <div class="inner">
+                                <span class="rotatingText">AI 결과를 검토하고 있어요</span>
+                              </div>
+                            </li>
+                            <li class="isWait">
+                              <div class="inner">
+                                <span class="rotatingText">추천 결과를 정리하고 있어요</span>
+                              </div>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">AI 추천 조건 재설정</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">'{역할}'에 대해 AI로 추천된 전체 인력입니다.</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="nodataBox typeLoading">
+                        <div class="innerBody">
+                          <i class="spinner"></i>
+                          <span class="title">문서 로드</span>
+                          <span class="text">어떤 프로젝트인지 먼저 확인하겠습니다.</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="card type1">
+                        <div class="cmnHeader xs">
+                          <div class="cmnHeaderTitleArea">
+                            <strong class="cmnHeaderTitle xs">AI 추천 인력</strong>
+                          </div>
+                        </div>
+                        <div class="tables">
+                          <table class="table sm" aria-label="AI 추천 인력 테이블">
+                            <colgroup>
+                              <col style="width: 40px" />
+                              <col style="width: 66px" />
+                              <col style="width: 80px" />
+                              <col style="width: 64px" />
+                              <col style="width: auto" />
+                            </colgroup>
+                            <thead>
+                              <tr>
+                                <th>선택</th>
+                                <th>상태</th>
+                                <th>프로필</th>
+                                <th>AI추천점수</th>
+                                <th>추천 사유</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td><input type="radio" /></td>
+                                <td><span class="badge manState case9">가용</span></td>
+                                <td>
+                                  <div class="infoMemberBasic sm">
+                                    <div class="infos">
+                                      <div class="row">
+                                        <span class="userName">김프로</span>
+                                        <span class="grade">P4</span>
+                                      </div>
+                                      <div class="row">
+                                        <a href="#none" class="buttonLink idNumber">1324234</a>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </td>
+                                <td><span class="infoMember score">95</span></td>
+                                <td class="tal fontXs">추천 사유가 들어가는 영역 추천 사유가 들어가는 영역 추천 사유가 들어가</td>
+                              </tr>
+                              <tr>
+                                <td><input type="radio" /></td>
+                                <td><span class="badge manState case3">투입가능</span></td>
+                                <td>
+                                  <div class="infoMemberBasic sm">
+                                    <div class="infos">
+                                      <div class="row">
+                                        <span class="userName">김프로</span>
+                                        <span class="grade">P4</span>
+                                      </div>
+                                      <div class="row">
+                                        <a href="#none" class="buttonLink idNumber">1324234</a>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </td>
+                                <td><span class="infoMember score">95</span></td>
+                                <td class="tal fontXs">추천 사유가 들어가는 영역 추천 사유가 들어가는 영역 추천 사유가 들어가</td>
+                              </tr>
+                              <tr class="isDisabled">
+                                <td><input type="radio" disabled /></td>
+                                <td><span class="badge manState case3">투입가능</span></td>
+                                <td>
+                                  <div class="infoMemberBasic sm">
+                                    <div class="infos">
+                                      <div class="row">
+                                        <span class="userName">김프로</span>
+                                        <span class="grade">P4</span>
+                                      </div>
+                                      <div class="row">
+                                        <a href="#none" class="buttonLink idNumber">1324234</a>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </td>
+                                <td><span class="infoMember score">95</span></td>
+                                <td class="tal fontXs">추천 사유가 들어가는 영역 추천 사유가 들어가는 영역 추천 사유가 들어가</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">선택 적용</button>
+                        <button type="button" class="button assistive outlined md round">AI 추천 조건 재설정</button>
+                        <button type="button" class="button assistive outlined md round">단가 등급만 지정</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">AI 추천 조건 재설정</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">'{역할}'에 적용할 AI 추천 조건을 재설정 합니다.<br />조정할 항목을 선택해주세요.</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">가중치 조절</button>
+                        <button type="button" class="button assistive outlined md round">필터 설정</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">가중치 조절</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">팝업에서 가중치 조절을 완료해주세요.</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">완료</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">설정한 조건으로 새로운 인력을 추천할까요?</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">AI 추천 받기</button>
+                        <button type="button" class="button assistive outlined md round">필터 설정</button>
+                        <button type="button" class="button assistive outlined md round">가중치 조절</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">완료</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">'{역할}'에 대해 AI로 추천된 전체 인력입니다.</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="card type1 flex1">
+                        <div class="cards">
+                          <div class="row">
+                            <div class="cardWrap flex1">
+                              <div class="cmnHeader xs">
+                                <div class="cmnHeaderTitleArea">
+                                  <strong class="cmnHeaderTitle xs">가중치</strong>
+                                </div>
+                              </div>
+                              <div class="card type3">
+                                <dl class="dlist type2">
+                                  <div class="row">
+                                    <dt>경험</dt>
+                                    <dd class="fontPrimary">50</dd>
+                                  </div>
+                                  <div class="row">
+                                    <dt>스킬</dt>
+                                    <dd class="fontPrimary">50</dd>
+                                  </div>
+                                  <div class="row">
+                                    <dt>역할</dt>
+                                    <dd class="fontPrimary">20</dd>
+                                  </div>
+                                </dl>
+                              </div>
+                            </div>
+        
+                            <div class="cardWrap flex2">
+                              <div class="cmnHeader xs">
+                                <div class="cmnHeaderTitleArea">
+                                  <strong class="cmnHeaderTitle xs">필터 설정</strong>
+                                </div>
+                              </div>
+                              <div class="card type3">
+                                <dl class="dlist type2 ellipsis">
+                                  <div class="row">
+                                    <dt>조직</dt>
+                                    <dd class="tooltipText" data-tooltip="AT 서비스 부문">AT 서비스 부문</dd>
+                                  </div>
+                                  <div class="row">
+                                    <dt>예산</dt>
+                                    <dd class="tooltipText" data-tooltip="Cloud부문, AT서비스 부문 > Talent CoE > NOVA PMO팀, AT서비스 부문 > Talent CoE > NOVA 개발5팀, AT서비스 부문 > Talent CoE > NOVA 개발6팀">Cloud부문, AT서비스 부문 > Talent CoE > NOVA PMO팀, AT서비스 부문 > Talent CoE > NOVA 개발5팀, AT서비스 부문 > Talent CoE > NOVA 개발6팀</dd>
+                                  </div>
+                                  <div class="row">
+                                    <dt>가용여부</dt>
+                                    <dd class="tooltipText" data-tooltip="가용 인력만 보기">가용 인력만 보기</dd>
+                                  </div>
+                                </dl>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">선택 적용</button>
+                        <button type="button" class="button assistive outlined md round">AI 추천 조건 재설정</button>
+                        <button type="button" class="button assistive outlined md round">단가 등급만 지정</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">선택 적용</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">'{역할}'에 '{이름}'을 배정했습니다.<br />AI추천을 종료할 경우 채팅창은 닫히며 추천 이력은 저장되지 않습니다.</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">종료하기</button>
+                        <button type="button" class="button assistive outlined md round">AI 추천 조건 재설정</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">종료하기</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+              </section>
+
+              <!-- AI Chat : 단기수요예측 -->
+              <section class="chatWrap">
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">올해 예상 BR 분석을 시작합니다. </p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="nodataBox typeLoading">
+                        <div class="innerBody">
+                          <i class="spinner"></i>
+                          <span class="title">실적 데이터 확인</span>
+                          <span class="text">지금까지의 BR 데이터를 확인합니다.</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+                
+                <!-- case1 : 당해년 AI 브리핑 -->
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">올해 예상 BR은 79%입니다.<br />해당 지표는 계획 대비 <span class="rateIndex isDown">2%</span>, 전년 대비 <span class="rateIndex isDown">0.3%</span> 하회하며 목표 수치와의 격차가 발생하고 있습니다. 계획비 비교 분석을 보시겠습니까?</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">보기</button>
+                        <button type="button" class="button assistive outlined md round">전년비 비교분석 보기</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">보기</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">올해 예상 BR은 79%입니다.<br />해당 지표는 계획 대비 <span class="rateIndex isUp">2%</span>, 전년 대비 <span class="rateIndex isUp">0.3%</span> 상회하고 있습니다.<br />상세 Action Item 확인을 위해서 S&OP로 이동하시겠어요?</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">이동</button>
+                        <button type="button" class="button assistive outlined md round">닫기</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">보기</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">현 예상 BR은 당초 계획비인 81%에서 2% 부족한 지표입니다.</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="card type2">
+                        <div class="brDataSummary mb10">
+                          <div class="objHeader">
+                            <div class="titleArea">
+                              <strong class="objTitle lg">계획비 미달</strong>
+                            </div>
+                          </div>
+                          <div class="objBody">
+                            <div class="row">
+                              <div class="col">
+                                <dl class="dlist">
+                                  <div class="row">
+                                    <dt>계획비</dt>
+                                    <dd><span class="objVal isDown">2.0%</span></dd>
+                                  </div>
+                                </dl>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="chartArea">
+                          <span class="tempImg sample"><img src="/assets/images/temp/graph2.jpg" class="" /></span><!-- sample 이미지 -->
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <p class="chatParagraph md2">데이터 심층 분석 결과, 2개의 부문에서 Action Item이 생성되었습니다.</p>
+                    </div>
+                    <div class="row">
+                      <div class="card type2 flex1">
+                        <dl class="dlist type6">
+                          <div class="row">
+                            <dt>AT서비스 부문</dt>
+                            <dd>올해 8월 BR 예상치가 계획치인 81%에서 <strong class="fontPrimary underline">2% 하락한 79%로 산정</strong>되었습니다.<br />OO 프로젝트 실주가 원인으로 예상됩니다. </dd>
+                          </div>
+                        </dl>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="card type2 flex1">
+                        <dl class="dlist type6">
+                          <div class="row">
+                            <dt>제조서비스 부문</dt>
+                            <dd>올해 8월 BR 예상치가 계획치인 81%에서 <strong class="fontPrimary underline">2% 하락한 79%로 산정</strong>되었습니다.<br />OO프로젝트를 위한 Front-end Development 스킬셋의 인력 부족이 예상됩니다. </dd>
+                          </div>
+                        </dl>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <p class="chatParagraph md2">전년비 비교 분석을 보시겠습니까?</p>
+                    </div>
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">보기</button>
+                        <button type="button" class="button assistive outlined md round">S&OP 확인하기</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">보기</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">현 예상 BR은 전년도 실적인 79.3%에서 0.3% 부족한 지표입니다. </p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="card type2">
+                        <div class="brDataSummary mb10">
+                          <div class="objHeader">
+                            <div class="titleArea">
+                              <strong class="objTitle lg">전년 실적 대비 미달</strong>
+                            </div>
+                          </div>
+                          <div class="objBody">
+                            <div class="row">
+                              <div class="col">
+                                <dl class="dlist">
+                                  <div class="row">
+                                    <dt>전년비</dt>
+                                    <dd><span class="objVal isDown">2.0%</span></dd>
+                                  </div>
+                                </dl>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="chartArea">
+                          <span class="tempImg sample"><img src="/assets/images/temp/graph2.jpg" class="" /></span><!-- sample 이미지 -->
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <p class="chatParagraph md2">데이터 심층 분석 결과, 2개의 부문에서 Action Item이 생성되었습니다. </p>
+                    </div>
+                    <div class="row">
+                      <div class="card type2 flex1">
+                        <dl class="dlist type6">
+                          <div class="row">
+                            <dt>AT서비스 부문</dt>
+                            <dd>올해 8월 BR 예상치가 계획치인 81%에서 <strong class="fontPrimary underline">2% 하락한 79%로 산정</strong>되었습니다.<br />OO 프로젝트 실주가 원인으로 예상됩니다. </dd>
+                          </div>
+                        </dl>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">S&OP 확인하기</button>
+                        <button type="button" class="button assistive outlined md round">완료</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+                <!-- //case1 : 당해년 AI 브리핑 -->
+                
+
+                <!-- case3 : M+12 AI 브리핑 -->
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">향후 11개월의 BR을 분석한 결과 26년 8월, 11월의 데이터가 전달보다 2% 하락될 것으로 예상됩니다. 관련한 S&OP를 확인하시겠어요?</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="card type2">
+                        <div class="brDataSummary mb10">
+                          <div class="objHeader">
+                            <div class="titleArea">
+                              <strong class="objTitle lg">8월 추정 BR</strong>
+                            </div>
+                          </div>
+                          <div class="objBody">
+                            <div class="row">
+                              <div class="col">
+                                <dl class="dlist">
+                                  <div class="row">
+                                    <dt>전월비</dt>
+                                    <dd><span class="objVal isDown">2.0%</span></dd>
+                                  </div>
+                                </dl>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="chartArea">
+                          <span class="tempImg sample"><img src="/assets/images/temp/graph2.jpg" class="" /></span><!-- sample 이미지 -->
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="card type2">
+                        <div class="brDataSummary mb10">
+                          <div class="objHeader">
+                            <div class="titleArea">
+                              <strong class="objTitle lg">11월 추정 BR</strong>
+                            </div>
+                          </div>
+                          <div class="objBody">
+                            <div class="row">
+                              <div class="col">
+                                <dl class="dlist">
+                                  <div class="row">
+                                    <dt>전월비</dt>
+                                    <dd><span class="objVal isDown">2.0%</span></dd>
+                                  </div>
+                                </dl>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="chartArea">
+                          <span class="tempImg sample"><img src="/assets/images/temp/graph2.jpg" class="" /></span><!-- sample 이미지 -->
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <p class="chatParagraph md2">데이터 심층 분석 결과, 2개의 부문에서 Action Item이 생성되었습니다.</p>
+                    </div>
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">S&OP 확인하기</button>
+                        <button type="button" class="button assistive outlined md round">닫기</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+                <!-- //case3 : M+12 AI 브리핑 -->
+
+                <!-- case4 : BR/UR 현황표 경고 선택시 -->
+                <!-- chatGroup -->
+                <div class="chats">
+                  <div class="chatHeader">
+                    <p class="chatTitle iconTitle iChatSymbol">올해 8월 BR이 전달에 비해 <span class="rateIndex isDown">2%</span> 하락될 것으로 예상됩니다.</p>
+                  </div>
+                  <div class="chatBody">
+                    <div class="row">
+                      <div class="card type2">
+                        <div class="brDataSummary mb10">
+                          <div class="objHeader">
+                            <div class="titleArea">
+                              <strong class="objTitle lg">8월 예상 BR 증감</strong>
+                            </div>
+                          </div>
+                          <div class="objBody">
+                            <div class="row">
+                              <div class="col">
+                                <dl class="dlist">
+                                  <div class="row">
+                                    <dt>전월비</dt>
+                                    <dd><span class="objVal isDown">2.0%</span></dd>
+                                  </div>
+                                </dl>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="chartArea">
+                          <span class="tempImg sample"><img src="/assets/images/temp/graph2.jpg" class="" /></span><!-- sample 이미지 -->
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <p class="chatParagraph md2">이를 해결하기 위해서는 다음 부문의 이슈 해결이 필요합니다.</p>
+                    </div>
+                    <div class="row">
+                      <div class="card type2 flex1">
+                        <dl class="dlist type6">
+                          <div class="row">
+                            <dt>AT서비스 부문</dt>
+                            <dd>올해 8월 BR 예상치가 계획치인 81%에서 <strong class="fontPrimary underline">2% 하락한 79%로 산정</strong>되었습니다.<br />OO 프로젝트 실주가 원인으로 예상됩니다. </dd>
+                          </div>
+                        </dl>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="card type2 flex1">
+                        <dl class="dlist type6">
+                          <div class="row">
+                            <dt>제조서비스 부문</dt>
+                            <dd>올해 8월 BR 예상치가 계획치인 81%에서 <strong class="fontPrimary underline">2% 하락한 79%로 산정</strong>되었습니다.<br />OO프로젝트를 위한 Front-end Development 스킬셋의 인력 부족이 예상됩니다. </dd>
+                          </div>
+                        </dl>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <p class="chatParagraph md2">추가로 전월비 하락이 예상되는 월입니다. 확인을 하고자 하는 월을 선택해주세요.</p>
+                    </div>
+                    <div class="row">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined md round">11월</button>
+                        <button type="button" class="button assistive outlined md round">12월</button>
+                        <button type="button" class="button assistive outlined md round">S&OP 확인하기</button>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <span class="time">오후 04:46</span>
+                    </div>
+                  </div>
+                  <div class="chatFooter">
+                    <div class="chatMessage">
+                      <span class="chatMessageText">11월</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- //chatGroup -->
+                <!-- //case4 : BR/UR 현황표 경고 선택시 -->
+
+              </section>
+              <!-- //AI Chat : 단기수요예측 -->
+            </div>
+            <!-- //panel 본문 -->
+          </div>
+          <!-- //panelBody -->
+        </div>
+      </div>
+      <!-- //panel : panelRight -->
+    </div>
+  </div>
+</body>
+
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const panelManager = new PanelManager();
+  panelManager.create(
+    '#panelAiChat', {
+      defaultWidth: 616,
+      minWidth: 512,
+      maxWidth: 800,
+      contentMinWidth: 1008,
+      storageKey: 'aiChat',
+      persistWidth: true,
+      restoreWidth: true,
+      autoFit: {
+        enabled: false,
+        applyConstraints: false,
+      },
+    }
+  );
+  
+  window.app = window.app || {};
+  window.app.panelManager = panelManager;
+
+  new rotationMotionItem('.rotationMotionItem', {
+    rotationTime: 10000,
+    persistFin: false,
+  });
+});
+</script>
+</html>

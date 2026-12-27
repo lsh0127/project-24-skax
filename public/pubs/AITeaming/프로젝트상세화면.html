@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader xl">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">프로젝트 정보</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyProjectDetail"><!-- 수정 : 20261030 / 클래스 -->
+                  <section class="section flex1"><!-- 수정 : 20261030 / 클래스 -->
+                    <div class="cards wrapper flex1"><!-- 수정 : 20261030 / 추가 -->
+                      <div class="cardContainer border borderPrimary"><!-- 수정 : 20261030 / 추가 -->
+                        <!-- case / 사업기회별 / : IV Pre-sales : 1.1 -->
+                        <div class="accordions type1 projectInfor" data-ui="accordions">
+                          <div class="accordion isExpand">
+                            <div class="accordionHeader cmnHeader">
+                              <div class="cmnHeaderTitleArea">
+                                <span class="badge businessStep">수행 Teaming</span>
+                                <h3 class="cmnHeaderTitle">(프로젝트 번호) 프로젝트 정보</h3>
+                              </div>
+                              <div class="cmnHeaderSideArea">
+                                <button type="button" class="buttonAccordion" data-ui="accordionTrigger"><span class="labelText" data-ui="triggerLabel"></span></button>
+                              </div>
+                            </div>
+                            <div class="accordionBody">
+                              <dl class="dlist type1c">
+                                <div class="row">
+                                  <dt>투자기간</dt>
+                                  <dd>2026.09.01~2027.08.31</dd>
+                                </div>
+                                <div class="row">
+                                  <dt>요청부서</dt>
+                                  <dd>금융사업개발1팀/금융사업본부</dd>
+                                </div>
+                                <div class="row">
+                                  <dt>책임부서(매출귀속조직)</dt>
+                                  <dd>금융사업개발1팀/금융사업본부</dd>
+                                </div>
+                                <div class="row">
+                                  <dt>수행PM</dt>
+                                  <dd>김영업 매니저</dd>
+                                </div>
+                                <div class="row">
+                                  <dt>총 투자비용</dt>
+                                  <dd>1,000,000,000원</dd>
+                                </div>
+                              </dl>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- //case / 사업기회별 / : IV Pre-sales : 1.1 -->
+                      </div>
+                      <div class="cardContainerWrapper"><!-- 수정 : 20261030 / 추가 -->
+                        <div class="cmnHeader">
+                          <div class="cmnHeaderTitleArea">
+                            <strong class="cmnHeaderTitle">담당 팀원</strong>
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="buttons">
+                              <button type="button" class="button outlined assistive md iconPre buttonUpload">PROMIS 보내기</button>
+                              <button type="button" class="button outlined assistive md iconPre buttonDownload">엑셀 다운로드</button>
+                              <button type="button" class="button outlined primary md iconPre buttonAiSet">AI 추천 조건 설정</button><!-- 수정 : 20261030 / 클래스 -->
+                            </div>
+                          </div>
+                        </div>
+                        <div class="noticeRow md invalid"><!-- 수정 : 20261030 / 클래스 -->
+                          <p class="text icon">단위업무 정보를 먼저 입력해주세요.</p>
+                        </div>
+                        <div class="cardContainer border borderPrimary flex1"><!-- 수정 : 20261030 / 추가 -->
+                          <div class="cmnHeader">
+                            <div class="cmnHeaderTitleArea">
+                              <div class="buttons sm">
+                                <button type="button" class="button filter sm isActive">전체</button>
+                                <button type="button" class="button filter sm">미배정</button>
+                              </div>
+                              <div class="radios">
+                                <label class="chckboxSwitch">
+                                  <span class="labelText">Skill-set 펼치기</span>
+                                  <input type="checkbox" data-check-toggle-item-button="skill" data-display="table-cell" />
+                                </label>
+                                <label class="chckboxSwitch">
+                                  <span class="labelText">월별 MM 펼치기</span>
+                                  <input type="checkbox" data-check-toggle-item-button="mtm" data-display="table-cell" />
+                                </label>
+                              </div>
+                            </div>
+                            <div class="cmnHeaderSideArea">
+                              <div class="buttons sm">
+                                <div class="col">
+                                  <button type="button" class="button assistive outlined sm">행 추가</button>
+                                  <button type="button" class="button assistive outlined sm">행 삭제</button>
+                                  <button type="button" class="button assistive outlined sm">행 복사</button>
+                                </div>
+                                <div class="col">
+                                  <button type="button" class="button primary solid sm">권한 설정</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+  
+                          <!-- case / 행추가 / 기본 구성 -->
+                          <div class="fieldsets bg row typeAddAssign">
+                            <dl class="fieldset type2">
+                              <div class="col step1">
+                                <dt>
+                                  <label><strong class="fontPrimary">1</strong>단위업무 선택</label>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBox">
+                                      <div class="dropdown">
+                                        <button class="dropdownButton">단위업무</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">직접입력</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                      <input type="text" class="fieldOver" placeholder="직접입력" style="display: none;" >
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <div class="fieldBox">
+                                      <div class="inputBox clickable" role="button">
+                                        <input type="text" placeholder="역할명 검색" readonly />
+                                      </div>
+                                      <div class="sideArea">
+                                        <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step2">
+                                <dt>
+                                  <label><strong class="fontPrimary">2</strong>투입 정보</label>
+                                  <button class="button iconOnly buttonTooltip3" data-tooltip="금액은 'step3 인력배정을 완료하면 입력됩니다">툴팁</button>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBox caseAssign">
+                                      <div class="dropdown">
+                                        <button class="dropdownButton">Assign type</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">Full-time</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">Part-time</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox period casePeriod">
+                                      <div class="inputBox">
+                                        <input type="text" placeholder="yyyy.mm.dd" />
+                                        <button type="button" class="button iconOnly buttonCalendar">입력 삭제</button>
+                                      </div>
+                                      <div class="inputBox">
+                                        <input type="text" placeholder="yyyy.mm.dd" />
+                                        <button type="button" class="button iconOnly buttonCalendar">입력 삭제</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <div class="fieldBox caseMM">
+                                      <div class="inputBox">
+                                        <input type="text" readonly />
+                                        <span class="unit">M/M</span>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox casePrice">
+                                      <div class="inputBox">
+                                        <input type="text" readonly />
+                                        <span class="unit">금액(KRW)</span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step3">
+                                <dt>
+                                  <label><strong class="fontPrimary">3</strong>인력 배정</label>
+                                  <div class="sideArea">
+                                    <span class="textBullet star text">인력 배정을 위해 필요한 조건을 선택하세요.</span>
+                                  </div>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBoxCard">
+                                      <div class="fieldBox">
+                                        <div class="dropdown">
+                                          <button class="dropdownButton">P레벨</button>
+                                          <!-- root menu -->
+                                          <div class="dropdownMenu">
+                                            <ul class="dropdownMenuInner">
+                                              <li class="menuItem">
+                                                <button class="menuButton">옵션1</button>
+                                              </li>
+                                              <li class="menuItem">
+                                                <button class="menuButton">옵션2</button>
+                                              </li>
+                                            </ul>
+                                          </div>
+                                        </div>
+                                      </div>
+                                      <button type="button" class="button outlined md primary">Skill-set 검색</button>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step4">
+                                <dt>
+                                  <label><strong class="fontPrimary">4</strong>팀원 지정</label>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <button type="button" class="button primary outlined md iconPre buttonAi widthFit">AI추천</button>
+                                    <button type="button" class="button assistive outlined md widthFit">직접입력</button>
+                                    <div class="fieldBox">
+                                      <div class="inputBox">
+                                        <input type="text" value="TBD (P1) Software Development | Front-end Development(3)" />
+                                        <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <button type="button" class="button assistive outlined md widthFit isSelected">TBD</button>
+                                    <div class="fieldBox">
+                                      <div class="inputBox" role="button">
+                                        <input type="text" placeholder="조직 선택" />
+                                      </div>
+                                      <div class="sideArea">
+                                        <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox">
+                                      <div class="dropdown">
+                                        <button class="dropdownButton">직급 선택</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션2</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                            </dl>
+                            <div class="fieldsetFooter">
+                              <div class="buttons"><!-- 수정 : 20261110 / 추가 -->
+                                <button type="button" class="button assistive outlined md">프로필 보기</button>
+                              </div>
+                              <div class="buttons">
+                                <button type="button" class="button assistive outlined md">취소</button>
+                                <button type="button" class="button primary solid md">등록</button>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //case / 행추가 / 기본 구성 -->
+  
+                          <div class="tables tablesScrollX">
+                            <!-- case / table : data O -->
+                            <table class="table data stripe thBorder" style="min-width: 1100px;">
+                              <!-- ==============================
+                                # tr 상태 설명
+                                  - 추가, 복사 : tr.isRowAdd
+                                  - 삭제 : tr.isRowDelete
+                                  - 수정 : tr.isRowModify
+  
+                                  - 자동배정 : tr.isAiAssign
+                              ============================== -->
+                              <colgroup>
+                                <!-- th-group : 역할 정보 -->
+                                <col style="width: 40px" />
+                                <col style="width: 80px" />
+                                <col style="width: 140px" />
+                                <col style="width: 160px" />
+                                <col style="width: 160px" data-check-toggle-item-target="skill" />
+  
+                                <!-- th-group : 배정 인력 -->
+                                <col style="width: 180px" />
+                                <col style="width: 80px" />
+                                <col style="width: 100px" />
+                                <col style="width: 90px" />
+                                <col style="width: 90px" />
+  
+                                <!-- th-group : 역할 기간 -->
+                                <col style="width: 127px" span="3" />
+  
+                                <!-- th-group : 월별MM -->
+                                <col style="width: 60px" span="9" data-check-toggle-item-target="mtm" />
+  
+                                <!-- th-group : 합계 -->
+                                <col style="width: 127px" span="3" />
+                              </colgroup>
+                              <thead>
+                                <!-- cell 25 -->
+                                <tr>
+                                  <th colspan="4" data-check-toggle-item-target="skill" data-toggle-colspan="5">역할 정보</th>
+                                  <th colspan="5">배정 인력</th>
+                                  <th colspan="3">역할 기간</th>
+                                  <th colspan="9" data-check-toggle-item-target="mtm" data-toggle-colspan="0">월별MM</th>
+                                  <th colspan="3">합계</th>
+                                </tr>
+                                <tr>
+                                  <!-- th-group : 역할 정보 -->
+                                  <th class="brn"><input type="checkbox" /></th>
+                                  <th class="brn">NO</th>
+                                  <th class="brn">단위업무</th>
+                                  <th>역할</th>
+                                  <th class="bg1" data-check-toggle-item-target="skill">Skill-set(Level)</th>
+  
+                                  <!-- th-group : 배정 인력 -->
+                                  <th class="brn">팀명</th>
+                                  <th class="brn">성명</th>
+                                  <th class="brn"></th>
+                                  <th class="brn">승인 여부</th><!-- 수정 : 20261030 / v1.5 -->
+                                  <th><button type="button" class="buttonLink2 inherit hex5">상태</button></th>
+  
+                                  <!-- th-group : 역할 기간 -->
+                                  <th class="brn">Assign Type</th>
+                                  <th class="brn">시작일</th>
+                                  <th>종료일</th>
+                                  
+                                  <!-- th-group : 월별MM -->
+                                  <th class="bg1" data-check-toggle-item-target="mtm">26/07</th>
+                                  <th class="bg1" data-check-toggle-item-target="mtm">26/08</th>
+                                  <th class="bg1" data-check-toggle-item-target="mtm">26/09</th>
+                                  <th class="bg1" data-check-toggle-item-target="mtm">26/10</th>
+                                  <th class="bg1" data-check-toggle-item-target="mtm">26/11</th>
+                                  <th class="bg1" data-check-toggle-item-target="mtm">26/12</th>
+                                  <th class="bg1" data-check-toggle-item-target="mtm">26/01</th>
+                                  <th class="bg1" data-check-toggle-item-target="mtm">26/02</th>
+                                  <th class="bg1" data-check-toggle-item-target="mtm">26/03</th>
+  
+                                  <!-- th group : 합계 -->
+                                  <th class="brn">MM</th>
+                                  <th class="brn">원가</th>
+                                  <th>총 합계</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <!-- th-group : 역할 정보 -->
+                                  <td><span class="colInner"><input type="checkbox" /></span></td><!-- 수정 : 20261030 / 모든 td 하위 span 에 colInner 클래스 추가 -->
+                                  <td><span class="colInner">900</span></td>
+                                  <td><span class="colInner">프로젝트 관리</span></td>
+                                  <td><span class="colInner"><span class="textIcon roleA case1">PM, 사업관리자</span></span></td><!-- 수정 : 20261030 / v1.5 -->
+                                  <td data-check-toggle-item-target="skill"><span class="colInner">자동화 Engineering</span></td>
+  
+                                  <!-- th-group : 배정 인력 -->
+                                  <td><span class="colInner">NOVA 개발 2팀</span></td>
+                                  <td><span class="colInner"><button type="button" class="buttonUnderline xs primary">김이름</button></span></td><!-- 수정 : 20261030 / v1.5 -->
+                                  <td><span class="colInner"><button type="button" class="button assistive outlined sm iconPre buttonAi">AI추천내역</button></span></td><!-- 수정 : 20261030 / v1.5 -->
+                                  <td><span class="colInner"><span class="badge approve case2">미승인</span></span></td><!-- 수정 : 20261030 / v1.5 -->
+                                  <td><span class="colInner"><span class="badge manState case3">투입가능</span></span></td>
+  
+                                  <!-- th-group : 역할 기간 -->
+                                  <td><span class="colInner">Full-time</span></td>
+                                  <td><span class="colInner">2026.07.01</span></td>
+                                  <td><span class="colInner">2027.03.31</span></td>
+  
+                                  <!-- th-group : 월별MM -->
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+  
+                                  <!-- th-group : 합계 -->
+                                  <td><span class="colInner"><strong>9.00</strong></span></td>
+                                  <td><span class="colInner">6,000,000</span></td>
+                                  <td><span class="colInner"><strong>54,000,000</strong></span></td>
+                                </tr>
+  
+                                <tr>
+                                  <!-- th-group : 역할 정보 -->
+                                  <td><span class="colInner"><input type="checkbox" /></span></td>
+                                  <td><span class="colInner">900</span></td>
+                                  <td><span class="colInner">프로젝트 관리</span></td>
+                                  <td><span class="colInner"><span class="textIcon roleA case2">총괄PM</span></span></td>
+                                  <td data-check-toggle-item-target="skill"><span class="colInner">자동화 Engineering</span></td>
+  
+                                  <!-- th-group : 배정 인력 -->
+                                  <td><span class="colInner">NOVA 개발 2팀</span></td>
+                                  <td><span class="colInner"><button type="button" class="buttonUnderline xs primary">TBD</button></span></td>
+                                  <td><span class="colInner"></span></td>
+                                  <td><span class="colInner"><span class="badge approve case1">승인</span></span></td>
+                                  <td><span class="colInner"><span class="badge manState case3">투입가능</span></span></td>
+                                  <!-- th-group : 역할 기간 -->
+                                  <td><span class="colInner">Full-time</span></td>
+                                  <td><span class="colInner">2026.07.01</span></td>
+                                  <td><span class="colInner">2027.03.31</span></td>
+  
+                                  <!-- th-group : 월별MM -->
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+  
+                                  <!-- th-group : 합계 -->
+                                  <td><span class="colInner"><strong>9.00</strong></span></td>
+                                  <td><span class="colInner">6,000,000</span></td>
+                                  <td><span class="colInner"><strong>54,000,000</strong></span></td>
+                                </tr>
+  
+                                <tr class="isUnavailableAssign"><!-- 수정 20261110 / 상태 추가 / 투입 불가 -->
+                                  <!-- th-group : 역할 정보 -->
+                                  <td><span class="colInner"><input type="checkbox" /></span></td>
+                                  <td><span class="colInner">900</span></td>
+                                  <td><span class="colInner">프로젝트 관리</span></td>
+                                  <td><span class="colInner"><span class="textIcon roleA case3">프로젝트 관리자</span></span></td>
+                                  <td data-check-toggle-item-target="skill"><span class="colInner">자동화 Engineering</span></td>
+  
+                                  <!-- th-group : 배정 인력 -->
+                                  <td><span class="colInner">NOVA 개발 2팀</span></td>
+                                  <td><span class="colInner"><button type="button" class="buttonUnderline xs primary">김이름</button></span></td>
+                                  <td><span class="colInner"></span></td>
+                                  <td><span class="colInner"><span class="badge approve case1">승인</span></span></td>
+                                  <td><span class="colInner"><span class="badge manState case3">투입가능</span></span></td>
+  
+                                  <!-- th-group : 역할 기간 -->
+                                  <td><span class="colInner">Full-time</span></td>
+                                  <td><span class="colInner">2026.07.01</span></td>
+                                  <td><span class="colInner">2027.03.31</span></td>
+  
+                                  <!-- th-group : 월별MM -->
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+  
+                                  <!-- th-group : 합계 -->
+                                  <td><span class="colInner"><strong>9.00</strong></span></td>
+                                  <td><span class="colInner">6,000,000</span></td>
+                                  <td><span class="colInner"><strong>54,000,000</strong></span></td>
+                                </tr>
+  
+                                <tr class="isAiAssign">
+                                  <!-- th-group : 역할 정보 -->
+                                  <td><span class="colInner"><input type="checkbox" /></span></td>
+                                  <td><span class="colInner">900</span></td>
+                                  <td><span class="colInner">프로젝트 관리</span></td>
+                                  <td><span class="colInner">ApplicationArchitect</span></td>
+                                  <td data-check-toggle-item-target="skill"><span class="colInner">자동화 Engineering</span></td>
+  
+                                  <!-- th-group : 배정 인력 -->
+                                  <td><span class="colInner">NOVA 개발 2팀</span></td>
+                                  <td><span class="colInner"><button type="button" class="buttonUnderline xs primary">김이름</button></span></td>
+                                  <td><span class="colInner"></span></td>
+                                  <td><span class="colInner"><span class="badge approve case1">승인</span></span></td>
+                                  <td><span class="colInner"><span class="badge manState case3">투입가능</span></span></td>
+  
+                                  <!-- th-group : 역할 기간 -->
+                                  <td><span class="colInner">Full-time</span></td>
+                                  <td><span class="colInner">2026.07.01</span></td>
+                                  <td><span class="colInner">2027.03.31</span></td>
+  
+                                  <!-- th-group : 월별MM -->
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+  
+                                  <!-- th-group : 합계 -->
+                                  <td><span class="colInner"><strong>9.00</strong></span></td>
+                                  <td><span class="colInner">6,000,000</span></td>
+                                  <td><span class="colInner"><strong>54,000,000</strong></span></td>
+                                </tr>
+  
+                                <tr class="isRowAdd">
+                                  <!-- th-group : 역할 정보 -->
+                                  <td><span class="colInner"><input type="checkbox" /></span></td>
+                                  <td><span class="colInner">900</span></td>
+                                  <td><span class="colInner">프로젝트 관리</span></td>
+                                  <td><span class="colInner">ApplicationArchitect</span></td>
+                                  <td data-check-toggle-item-target="skill"><span class="colInner">자동화 Engineering</span></td>
+  
+                                  <!-- th-group : 배정 인력 -->
+                                  <td><span class="colInner">NOVA 개발 2팀</span></td>
+                                  <td><span class="colInner"><button type="button" class="buttonUnderline xs primary">김이름</button></span></td>
+                                  <td><span class="colInner"></span></td>
+                                  <td><span class="colInner"><span class="badge approve case1">승인</span></span></td>
+                                  <td><span class="colInner"><span class="badge manState case3">투입가능</span></span></td>
+  
+                                  <!-- th-group : 역할 기간 -->
+                                  <td><span class="colInner">Full-time</span></td>
+                                  <td><span class="colInner">2026.07.01</span></td>
+                                  <td><span class="colInner">2027.03.31</span></td>
+  
+                                  <!-- th-group : 월별MM -->
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+  
+                                  <!-- th-group : 합계 -->
+                                  <td><span class="colInner"><strong>9.00</strong></span></td>
+                                  <td><span class="colInner">6,000,000</span></td>
+                                  <td><span class="colInner"><strong>54,000,000</strong></span></td>
+                                </tr>
+  
+                                <tr class="isRowDelete">
+                                  <!-- th-group : 역할 정보 -->
+                                  <td><span class="colInner"><input type="checkbox" /></span></td>
+                                  <td><span class="colInner">900</span></td>
+                                  <td><span class="colInner">프로젝트 관리</span></td>
+                                  <td><span class="colInner">ApplicationArchitect</span></td>
+                                  <td data-check-toggle-item-target="skill"><span class="colInner">자동화 Engineering</span></td>
+  
+                                  <!-- th-group : 배정 인력 -->
+                                  <td><span class="colInner">NOVA 개발 2팀</span></td>
+                                  <td><span class="colInner"><button type="button" class="buttonUnderline xs primary">김이름</button></span></td>
+                                  <td><span class="colInner"></span></td>
+                                  <td><span class="colInner"><span class="badge approve case1">승인</span></span></td>
+                                  <td><span class="colInner"><span class="badge manState case3">투입가능</span></span></td>
+  
+                                  <!-- th-group : 역할 기간 -->
+                                  <td><span class="colInner">Full-time</span></td>
+                                  <td><span class="colInner">2026.07.01</span></td>
+                                  <td><span class="colInner">2027.03.31</span></td>
+  
+                                  <!-- th-group : 월별MM -->
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+  
+                                  <!-- th-group : 합계 -->
+                                  <td><span class="colInner"><strong>9.00</strong></span></td>
+                                  <td><span class="colInner">6,000,000</span></td>
+                                  <td><span class="colInner"><strong>54,000,000</strong></span></td>
+                                </tr>
+  
+                                <tr class="isRowModify">
+                                  <!-- th-group : 역할 정보 -->
+                                  <td><span class="colInner"><input type="checkbox" /></span></td>
+                                  <td><span class="colInner">900</span></td>
+                                  <td><span class="colInner">프로젝트 관리</span></td>
+                                  <td><span class="colInner">ApplicationArchitect</span></td>
+                                  <td data-check-toggle-item-target="skill"><span class="colInner">자동화 Engineering</span></td>
+  
+                                  <!-- th-group : 배정 인력 -->
+                                  <td><span class="colInner">NOVA 개발 2팀</span></td>
+                                  <td><span class="colInner"><button type="button" class="buttonUnderline xs primary">김이름</button></span></td>
+                                  <td><span class="colInner"></span></td>
+                                  <td><span class="colInner"><span class="badge approve case1">승인</span></span></td>
+                                  <td><span class="colInner"><span class="badge manState case3">투입가능</span></span></td>
+  
+                                  <!-- th-group : 역할 기간 -->
+                                  <td><span class="colInner">Full-time</span></td>
+                                  <td><span class="colInner">2026.07.01</span></td>
+                                  <td><span class="colInner">2027.03.31</span></td>
+  
+                                  <!-- th-group : 월별MM -->
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+                                  <td data-check-toggle-item-target="mtm"><span class="colInner">1.00</span></td>
+  
+                                  <!-- th-group : 합계 -->
+                                  <td><span class="colInner"><strong>9.00</strong></span></td>
+                                  <td><span class="colInner">6,000,000</span></td>
+                                  <td><span class="colInner"><strong>54,000,000</strong></span></td>
+                                </tr>
+  
+                              </tbody>
+                            </table>
+                            <!-- //case / table : data O -->
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- floatingArea -->
+                    <div class="floatingArea bottom">
+                      <!-- 수정 : 20261030 -->
+                      <!-- totalAmount -->
+                      <div class="totalAmount highlight">
+                        <div class="inner">
+                          <div class="cmnHeader">
+                            <div class="cmnHeaderTitleArea">
+                              <strong class="cmnHeaderTitle iconTitle iAmount">실투입 인건비</strong>
+                            </div>
+                            <div class="cmnHeaderSideArea">
+                              <span class="textNotify">이관 인건비, OT비는 포함되지 않은 금액입니다.</span>
+                              <div class="amounts">
+                                <div class="amount">
+                                  <span class="number mm">6.48MM</span>
+                                  <span class="fluctuation">(<span class="rateIndex isDown">40.12</span>)</span>
+                                </div>
+                                <div class="amount">
+                                  <span class="number cost">138,380,830</span>
+                                  <span class="fluctuation">(<span class="rateIndex isUp">32,000,000</span>)</span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="totalAmountFooter">
+                              <div class="buttons">
+                                <button type="button" class="button solid primary md">저장</button>
+                                <button type="button" class="button solid submit md">승인요청</button>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //totalAmount -->
+                      <!-- //수정 : 20261030 -->
+                      
+                      <!-- noticeListArea -->
+                      <div class="noticeListArea">
+                        <div class="innerBody">
+                          <p class="textIcon ai iconPrimary2">해당 서비스는 생성형 <strong>AI를 활용하여 답변을 제공</strong>하며, 중요한 의사결정 시에는 반드시 내용을 확인해 주세요</p>
+                        </div>
+                      </div>
+                      <!-- //noticeListArea -->
+                    </div>
+                    <!-- //floatingArea -->
+                  </section>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+                
+              </div>
+            </div>
+            
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+
+      <!-- panel : panelRight -->
+      <div class="panel panelRight panelAiChat typeAiTeaming isCollapsed" id="panelAiChat">
+        <!-- panelHandleArea-->
+        <div class="panelHandleArea">
+          <div class="panelToggleButtonArea">
+            <div class="buttons top">
+              <button type="button" class="button iconOnly buttonAichatOpen" data-panel-target="panelAiChat" data-panel-action="open">AI Chat 열기</button>
+            </div>
+          </div>
+          <div class="resizeHandle"></div>
+        </div>
+        <!-- //panelHandleArea-->
+
+        <div class="panelContainer">
+          <div class="cmnHeader panelHeader border">
+            <div class="cmnHeaderSideArea">
+              <div class="buttons">
+                <button type="button" class="button iconOnly buttonAichatClose" data-panel-target="panelAiChat" data-panel-action="close">AI Chat 닫기</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- panelBody -->
+          <div class="panelBody">
+            //
+          </div>
+          <!-- //panelBody -->
+        </div>
+      </div>
+      <!-- //panel : panelRight -->
+    </div>
+  </div>
+</body>
+
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const panelManager = new PanelManager();
+  panelManager.create(
+    '#panelAiChat', {
+      defaultWidth: 616,
+      minWidth: 512,
+      maxWidth: 800,
+      contentMinWidth: 1008,
+      storageKey: 'aiChat',
+      persistWidth: true,
+      restoreWidth: true,
+      autoFit: {
+        enabled: false,
+        applyConstraints: false,
+      },
+    }
+  );
+  
+  window.app = window.app || {};
+  window.app.panelManager = panelManager;
+});
+
+// onload
+window.addEventListener('DOMContentLoaded', () => {
+  // Tooltip
+  new Tooltip();
+
+  // table x scroll
+  new TableScroller({
+    className: 'tablesScrollX'
+  });
+
+  // switch toggle
+  initCheckToggleItems();
+
+  // Accordion
+  Accordion.init();
+
+  // Dropdown
+  Dropdown.initAll();
+});
+</script>
+</html>

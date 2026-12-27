@@ -1,0 +1,1283 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader xl">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">리소스 관리</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyMainResource">
+                  <section class="section">
+                    <div class="cards wrapper">
+
+                      <strong class="tempGuideTitle">본부장 / 버전생성 전</strong>
+                      <!-- case : 본부장 / 버전생성 전 ============================== -->
+                      <!-- container : 조직별 BR 변화 -->
+                      <div class="cardContainer border borderPrimary">
+                        <div class="cmnHeader cardContainerHeader">
+                          <div class="cmnHeaderTitleArea gapSm">
+                            <h3 class="cmnHeaderTitle">조직별 BR 변화</h3>
+                            <span class="badge etc onlyRead">읽기 전용</span>
+                            <!-- 수정 : 20261201 / v2.0 -->
+                            <!--
+                            <dl class="dlist type4 row colon border bg caseBrHeader">
+                              <div class="row">
+                                <dt>목표 BR</dt>
+                                <dd><strong class="fontRed">80%</strong></dd>
+                              </div>
+                            </dl>
+                            -->
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="buttons">
+                              <span class="badge deadline case1">11/27(금) 00:00 마감</span><!-- 수정 : 20261201 / v2.0 -->
+                              <span class="badge deadline case2">11/27(금) 00:00 마감됨</span><!-- 수정 : 20261201 / v2.0 -->
+                              <!-- <button type="button" class="button outlined sm assistive iconPre buttonUpload">신규 버전 업로드</button> --><!-- 수정 : 20261201 / v2.0 -->
+                              <!-- <button type="button" class="button outlined sm assistive iconPre buttonDownload">신규 버전 양식 다운로드</button> --><!-- 수정 : 20261201 / v2.0 -->
+                              <button type="button" class="button outlined sm primary iconPre buttonDownload">전체 버전 다운로드</button>
+                              <button type="button" class="button outlined sm primary iconPre buttonDownload iconSuf buttonSpinner1" disabled>다운로드 중</button><!-- 수정 : 20261201 / v2.0 -->
+                            </div>
+                          </div>
+                        </div>
+                        <div class="cardContainerBody">
+                          <div class="tables tablesScrollX caseMainResourceBr">
+                            <table class="table data border"><!-- 수정 : 20261022 / 클래스 -->
+                              <thead>
+                                <tr>
+                                  <th class="fixedCell left1 th1 tal borderRight"><span class="colInner">구분</span></th>
+                                  <th role="button"><span class="colInner">Enterprise Solution2 본부</span></th>
+                                  <th role="button" class="isSelected"><span class="colInner">AX ERP서비스 1팀</span></th>
+                                  <th role="button" class="isSelected"><span class="colInner">AX ERP서비스 2팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 3팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 4팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 5팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 6팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 7팀</span></th>
+                                  <th class="fixedCell right1 borderLeft rightFirst"><span class="colInner">버전</span></th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr class="isWatching">
+                                  <th class="fixedCell left1 th1 tal borderRight">
+                                    <span class="colInner">기존 BR</span>
+                                  </th>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">85.7%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">0.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="fixedCell right right1 borderLeft rightFirst">
+                                    <span class="colInner">
+                                      <button type="button" class="button outlined sm primary">불러오기</button>
+                                      <button type="button" class="button outlined sm assistive">삭제</button>
+                                    </span>
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //container : 조직별 BR 변화 -->
+                      <!-- //case : 본부장 / 버전생성 전 ============================== -->
+
+                      <strong class="tempGuideTitle">본부장 / 버전생성 후</strong>
+                      <!-- case : 본부장 / loading ============================== -->
+                      <!-- case : 본부장 / 버전생성 후 ============================== -->
+                      <!-- container : 조직별 BR 변화 -->
+                      <div class="cardContainer border borderPrimary">
+                        <div class="cmnHeader cardContainerHeader">
+                          <div class="cmnHeaderTitleArea gapSm">
+                            <h3 class="cmnHeaderTitle">조직별 BR 변화</h3>
+                            <span class="badge etc onlyRead">읽기 전용</span>
+                            <!-- 수정 : 20261201 / v2.0 -->
+                            <!--
+                            <dl class="dlist type4 row colon border bg caseBrHeader">
+                              <div class="row">
+                                <dt>목표 BR</dt>
+                                <dd><strong class="fontRed">80%</strong></dd>
+                              </div>
+                            </dl>
+                            -->
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="buttons">
+                              <span class="badge deadline case1">11/27(금) 00:00 마감</span><!-- 수정 : 20261201 / v2.0 -->
+                              <span class="badge deadline case2">11/27(금) 00:00 마감됨</span><!-- 수정 : 20261201 / v2.0 -->
+                              <!-- <button type="button" class="button outlined sm assistive iconPre buttonUpload">신규 버전 업로드</button> --><!-- 수정 : 20261201 / v2.0 -->
+                              <!-- <button type="button" class="button outlined sm assistive iconPre buttonDownload">신규 버전 양식 다운로드</button> --><!-- 수정 : 20261201 / v2.0 -->
+                              <button type="button" class="button outlined sm primary iconPre buttonDownload">전체 버전 다운로드</button>
+                              <button type="button" class="button outlined sm primary iconPre buttonDownload iconSuf buttonSpinner1" disabled>다운로드 중</button><!-- 수정 : 20261201 / v2.0 -->
+                            </div>
+                          </div>
+                        </div>
+                        <div class="cardContainerBody">
+                          <div class="tables tablesScrollX caseMainResourceBr">
+                            <table class="table data border"><!-- 수정 : 20261022 / 클래스 -->
+                              <thead>
+                                <tr>
+                                  <th class="fixedCell left1 th1 tal borderRight"><span class="colInner">구분</span></th>
+                                  <th role="button"><span class="colInner">Enterprise Solution2 본부</span></th>
+                                  <th role="button" class="isSelected"><span class="colInner">AX ERP서비스 1팀</span></th>
+                                  <th role="button" class="isSelected"><span class="colInner">AX ERP서비스 2팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 3팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 4팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 5팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 6팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 7팀</span></th>
+                                  <th class="fixedCell right1 borderLeft rightFirst"><span class="colInner">버전</span></th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <th class="fixedCell left1 th1 tal borderRight">
+                                    <span class="colInner">기존 BR</span>
+                                  </th>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">85.7%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">0.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="fixedCell right right1 borderLeft rightFirst">
+                                    <span class="colInner">
+                                      <button type="button" class="button outlined sm primary">불러오기</button>
+                                    </span>
+                                  </td>
+                                </tr>
+                                <!-- 버전 -->
+                                <tr class="isWatching">
+                                  <td class="fixedCell left1 th1 tal borderRight">
+                                    <span class="colInner">
+                                      <div class="columnBox"><!-- 수정 : 20261022 / 추가 -->
+                                        <button type="button" class="button transparent iconPre buttonAccordion triangleDeep10 isCollapse" onclick="toggleGroup(this, 'groupA-Depth1', 'table-row')">V1</button>
+                                        <div class="itemGroupA">
+                                          <span class="item">2건</span>
+                                          <span class="item">09/04 13:41</span>
+                                        </div>
+                                      </div>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">85.7%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex isDown">8.2%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex isUp">14.3%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">0.0%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="fixedCell right right1 borderLeft rightFirst">
+                                    <span class="colInner">
+                                      <button type="button" class="button outlined sm primary iconSuf buttonSpinner1" disabled>불러오기</button><!-- 수정 : 20261022 / 클래스 (로딩 중일때 disabled 속성, .iconSuf.buttonSpinner1 클래스 추가) -->
+                                      <button type="button" class="button outlined sm primary">BR 반영</button><!-- 수정 : 20261201 / v2.0 -->
+                                      <button type="button" class="button outlined sm assistive">삭제</button>
+                                    </span>
+                                  </td>
+                                </tr>
+                                <tr data-togglegroup="groupA-Depth1" data-original-display="table-row" style="display: none;">
+                                  <td colspan="10" class="p0">
+                                    <span class="colInner">
+                                      <ul class="assignInfoSummaryList border">
+                                        <li class="assignInfoSummaryListLi">
+                                          <div class="assignInfoSummary row type2">
+                                            <div class="badgeArea">
+                                              <span class="badge manState2 case1">투입</span>
+                                            </div>
+                                            <div class="row">
+                                              <span class="text person highlight">강태양</span>
+                                              <span class="text project highlight">KB은행 OOO Agent 구축 제안 프로젝트</span>
+                                              <!-- 수정 : 20261201 / v2.0 -->
+                                              <div class="subArea">
+                                                <span class="textGroup">
+                                                  <span class="innerText period">26/11~27/02</span>
+                                                  <span class="innerText manMonth">4.0M/M</span>
+                                                </span>
+                                              </div>
+                                            </div>
+                                          </div>
+                                        </li>
+                                        <li class="assignInfoSummaryListLi">
+                                          <div class="assignInfoSummary row type2">
+                                            <div class="badgeArea">
+                                              <span class="badge manState2 case2">조정</span>
+                                            </div>
+                                            <div class="row">
+                                              <span class="text person highlight">강태양</span>
+                                              <span class="text project highlight">KB은행 OOO Agent 구축 제안 프로젝트</span>
+                                              <!-- 수정 : 20261201 / v2.0 -->
+                                              <div class="subArea">
+                                                <span class="textGroup isBefore">
+                                                  <span class="innerText period">26/11~27/02</span>
+                                                  <span class="innerText manMonth">4.0M/M</span>
+                                                </span>
+                                                <span class="textGroup isAfter">
+                                                  <span class="innerText period">26/11~27/02</span>
+                                                  <span class="innerText manMonth">4.0M/M</span>
+                                                </span>
+                                              </div>
+                                            </div>
+                                          </div>
+                                        </li>
+                                        <li class="assignInfoSummaryListLi">
+                                          <div class="assignInfoSummary row type2">
+                                            <div class="badgeArea">
+                                              <span class="badge manState2 case3">해제</span><!-- 수정 : 20261215 / v2.3 -->
+                                            </div>
+                                            <div class="row">
+                                              <span class="text person highlight">강태양</span>
+                                              <span class="text project highlight">KB은행 OOO Agent 구축 제안 프로젝트</span>
+                                              <!-- 수정 : 20261201 / v2.0 -->
+                                              <div class="subArea">
+                                                <span class="textGroup">
+                                                  <span class="innerText period isExclusion">26/11~27/02</span>
+                                                  <span class="innerText manMonth isExclusion">4.0M/M 제외</span>
+                                                </span>
+                                              </div>
+                                            </div>
+                                          </div>
+                                        </li>
+                                        <li class="assignInfoSummaryListLi">
+                                          <div class="assignInfoSummary row type2">
+                                            <div class="badgeArea">
+                                              <span class="badge manState2 case4">추가</span><!-- 수정 : 20261215 / v2.3 -->
+                                            </div>
+                                            <div class="row">
+                                              <span class="text role highlight">개발자</span>
+                                              <span class="text project highlight">KB은행 OOO Agent 구축 제안 프로젝트</span>
+                                              <!-- 수정 : 20261201 / v2.0 -->
+                                              <div class="subArea">
+                                                <span class="textGroup">
+                                                  <span class="innerText role">Backend Developer</span>
+                                                  <span class="innerText period">26/11~27/02</span>
+                                                  <span class="innerText manMonth">4.0M/M</span>
+                                                </span>
+                                              </div>
+                                            </div>
+                                          </div>
+                                        </li>
+                                        <li class="assignInfoSummaryListLi">
+                                          <div class="assignInfoSummary row type2">
+                                            <div class="badgeArea">
+                                              <span class="badge manState2 case2">조정</span>
+                                            </div>
+                                            <div class="row">
+                                              <span class="text role highlight">QA(← 데이터 담당) 역할 수정</span><!-- 수정 : 20261201 / v2.0 -->
+                                              <span class="text project highlight">KB은행 OOO Agent 구축 제안 프로젝트</span>
+                                              <!-- 수정 : 20261201 / v2.0 -->
+                                              <div class="subArea">
+                                                <span class="textGroup isBefore">
+                                                  <span class="innerText period">26/11~27/02</span>
+                                                  <span class="innerText manMonth">4.0M/M</span>
+                                                </span>
+                                                <span class="textGroup isAfter">
+                                                  <span class="innerText period">26/11~27/02</span>
+                                                  <span class="innerText manMonth">4.0M/M</span>
+                                                </span>
+                                              </div>
+                                            </div>
+                                          </div>
+                                        </li>
+                                        <li class="assignInfoSummaryListLi">
+                                          <div class="assignInfoSummary row type2">
+                                            <div class="badgeArea">
+                                              <span class="badge manState2 case5">삭제</span><!-- 수정 : 20261215 / v2.3 -->
+                                            </div>
+                                            <div class="row">
+                                              <span class="text person highlight">인프라 담당</span>
+                                              <span class="text project highlight">KB은행 OOO Agent 구축 제안 프로젝트</span>
+                                              <!-- 수정 : 20261201 / v2.0 -->
+                                              <div class="subArea">
+                                                <span class="textGroup">
+                                                  <span class="innerText role">Backend Developer</span>
+                                                  <span class="innerText period isExclusion">26/11~27/02</span>
+                                                  <span class="innerText manMonth isExclusion">4.0M/M 제외</span>
+                                                </span>
+                                              </div>
+                                            </div>
+                                          </div>
+                                        </li>
+                                      </ul>
+                                    </span>
+                                  </td>
+                                </tr>
+                                <!-- //버전 -->
+
+                                <!-- 버전 -->
+                                <tr>
+                                  <td class="fixedCell left1 th1 tal borderRight">
+                                    <span class="colInner">
+                                      <div class="columnBox"><!-- 수정 : 20261022 / 추가 -->
+                                        <button type="button" class="button transparent iconPre buttonAccordion triangleDeep10 isCollapse" onclick="toggleGroup(this, 'groupA-Depth2', 'table-row')">V1</button>
+                                        <div class="itemGroupA">
+                                          <span class="item">2건</span>
+                                          <span class="item">09/04 13:41</span>
+                                        </div>
+                                      </td>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">85.7%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex isDown">8.2%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex isUp">14.3%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">0.0%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="fixedCell right right1 borderLeft rightFirst">
+                                    <span class="colInner">
+                                      <button type="button" class="button outlined sm primary">불러오기</button>
+                                      <button type="button" class="button outlined sm primary">버전 적용</button>
+                                      <button type="button" class="button outlined sm assistive">삭제</button>
+                                    </span>
+                                  </td>
+                                </tr>
+                                <tr data-togglegroup="groupA-Depth2" data-original-display="table-row" style="display: none;">
+                                  <td colspan="10" class="p0">
+                                    <span class="colInner">
+                                      <ul class="assignInfoSummaryList border">
+                                        <li class="assignInfoSummaryListLi">
+                                          <div class="assignInfoSummary row type2">
+                                            <div class="badgeArea">
+                                              <span class="badge manState2 case1">투입</span>
+                                            </div>
+                                            <div class="row">
+                                              <span class="text person highlight">강태양</span>
+                                              <span class="text project highlight">KB은행 OOO Agent 구축 제안 프로젝트</span>
+                                              <!-- 수정 : 20261201 / v2.0 -->
+                                              <div class="subArea">
+                                                <span class="textGroup">
+                                                  <span class="innerText period">26/11~27/02</span>
+                                                  <span class="innerText manMonth">4.0M/M</span>
+                                                </span>
+                                              </div>
+                                            </div>
+                                          </div>
+                                        </li>
+                                      </ul>
+                                    </span>
+                                  </td>
+                                </tr>
+                                <!-- //버전 -->
+                                 <!-- 버전 -->
+                                <tr>
+                                  <td class="fixedCell left1 th1 tal borderRight">
+                                    <span class="colInner">
+                                      <div class="columnBox"><!-- 수정 : 20261022 / 추가 -->
+                                        <button type="button" class="button transparent iconPre buttonAccordion triangleDeep10 isCollapse" onclick="toggleGroup(this, 'groupA-Depth3', 'table-row')">V1</button>
+                                        <div class="itemGroupA">
+                                          <span class="item">2건</span>
+                                          <span class="item">09/04 13:41</span>
+                                        </div>
+                                      </td>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">85.7%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex isDown">8.2%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex isUp">14.3%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">0.0%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="fixedCell right right1 borderLeft rightFirst">
+                                    <span class="colInner">
+                                      <button type="button" class="button outlined sm primary">불러오기</button>
+                                      <button type="button" class="button outlined sm primary" disabled>적용 완료</button>
+                                      <button type="button" class="button outlined sm assistive" disabled>삭제</button>
+                                    </span>
+                                  </td>
+                                </tr>
+                                <tr data-togglegroup="groupA-Depth3" data-original-display="table-row" style="display: none;">
+                                  <td colspan="10" class="p0">
+                                    <span class="colInner">
+                                      <ul class="assignInfoSummaryList border">
+                                        <li class="assignInfoSummaryListLi">
+                                          <div class="assignInfoSummary row type2">
+                                            <div class="badgeArea">
+                                              <span class="badge manState2 case1">투입</span>
+                                            </div>
+                                            <div class="row">
+                                              <span class="text person highlight">강태양</span>
+                                              <span class="text project highlight">KB은행 OOO Agent 구축 제안 프로젝트</span>
+                                              <!-- 수정 : 20261201 / v2.0 -->
+                                              <div class="subArea">
+                                                <span class="textGroup">
+                                                  <span class="innerText period">26/11~27/02</span>
+                                                  <span class="innerText manMonth">4.0M/M</span>
+                                                </span>
+                                              </div>
+                                            </div>
+                                          </div>
+                                        </li>
+                                      </ul>
+                                    </span>
+                                  </td>
+                                </tr>
+                                <!-- //버전 -->
+                              </tbody>
+                            </table>
+                          </div>
+                          <div class="cardContainer border borderPrimary2">
+                            <div class="cmnHeader cardContainerHeader">
+                              <div class="cmnHeaderTitleArea">
+                                <h4 class="cmnHeaderTitle">M+12 월별 BR 변화</h4>
+                              </div>
+                              <div class="cmnHeaderSideArea">
+                                <div class="buttons">
+                                  <button type="button" class="button transparent iconOnly deleteVersionAll">삭제</button>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="cardContainerBody">
+                              <div class="cardContainer bg bgPrimary caseMainResouceM12Inner">
+                                <div class="cmnHeader cardContainerHeader">
+                                  <div class="cmnHeaderTitleArea">
+                                    <h5 class="cmnHeaderTitle primary2">AX ERP서비스 1팀</h5>
+                                  </div>
+                                  <div class="cmnHeaderSideArea">
+                                    <div class="buttons">
+                                      <button type="button" class="button transparent iconOnly deleteVersion">삭제</button>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="cardContainerBody">
+                                  <div class="tables tablesScrollX caseMainResourceBrTeam">
+                                    <table class="table data border"><!-- 수정 : 20261022 / 클래스 -->
+                                      <thead>
+                                        <tr>
+                                          <th class="fixedCell left1 th1 tal borderRight"><span class="colInner">구분</span></th>
+                                          <th><span class="colInner">26/09</span></th>
+                                          <th><span class="colInner">26/10</span></th>
+                                          <th><span class="colInner">26/11</span></th>
+                                          <th><span class="colInner">26/12</span></th>
+                                          <th><span class="colInner">27/01</span></th>
+                                          <th><span class="colInner">27/02</span></th>
+                                          <th><span class="colInner">27/03</span></th>
+                                          <th><span class="colInner">27/04</span></th>
+                                          <th><span class="colInner">27/05</span></th>
+                                          <th><span class="colInner">27/06</span></th>
+                                          <th><span class="colInner">27/07</span></th>
+                                          <th><span class="colInner">27/08</span></th>
+                                        </tr>
+                                      </thead>
+                                      <tbody>
+                                        <tr>
+                                          <th class="fixedCell left1 th1 tal borderRight">
+                                            <span class="colInner">V1</span>
+                                          </th>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">85.7%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">100.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">100.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">100.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">42.9%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">42.9%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">42.9%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">57.1%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                        </tr>
+                                        <tr>
+                                          <th class="fixedCell left1 th1 tal borderRight">
+                                            <span class="colInner">V1</span>
+                                          </th>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">85.7%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">100.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">100.0%</span>
+                                                <span class="rateIndex isDown">8.2%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">100.0%</span>
+                                                <span class="rateIndex isUp">14.3%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">42.9%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">42.9%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">42.9%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">57.1%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="cardContainer bg bgPrimary caseMainResouceM12Inner">
+                                <div class="cmnHeader cardContainerHeader">
+                                  <div class="cmnHeaderTitleArea">
+                                    <h5 class="cmnHeaderTitle primary2">AX ERP서비스 1팀</h5>
+                                  </div>
+                                  <div class="cmnHeaderSideArea">
+                                    <div class="buttons">
+                                      <button type="button" class="button transparent iconOnly deleteVersion">삭제</button>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="cardContainerBody">
+                                  <div class="tables tablesScrollX caseMainResourceBrTeam">
+                                    <table class="table data border"><!-- 수정 : 20261022 / 클래스 -->
+                                      <thead>
+                                        <tr>
+                                          <th class="fixedCell left1 th1 tal borderRight"><span class="colInner">구분</span></th>
+                                          <th><span class="colInner">26/09</span></th>
+                                          <th><span class="colInner">26/10</span></th>
+                                          <th><span class="colInner">26/11</span></th>
+                                          <th><span class="colInner">26/12</span></th>
+                                          <th><span class="colInner">27/01</span></th>
+                                          <th><span class="colInner">27/02</span></th>
+                                          <th><span class="colInner">27/03</span></th>
+                                          <th><span class="colInner">27/04</span></th>
+                                          <th><span class="colInner">27/05</span></th>
+                                          <th><span class="colInner">27/06</span></th>
+                                          <th><span class="colInner">27/07</span></th>
+                                          <th><span class="colInner">27/08</span></th>
+                                        </tr>
+                                      </thead>
+                                      <tbody>
+                                        <tr>
+                                          <th class="fixedCell left1 th1 tal borderRight">
+                                            <span class="colInner">V1</span>
+                                          </th>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">85.7%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">100.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">100.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">100.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">42.9%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">42.9%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">42.9%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">57.1%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                          <td>
+                                            <span class="colInner">
+                                              <span class="valueBox">
+                                                <span class="valueIndex">0.0%</span>
+                                              </span>
+                                            </span>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //container : 조직별 BR 변화 -->
+                      <!-- //case : 본부장 / 버전생성 후 ============================== -->
+
+                      <strong class="tempGuideTitle">팀장</strong>
+                      <!-- case : 팀장 ============================== -->
+                      <!-- container : M+12 월별 BR 변화 -->
+                      <div class="cardContainer border borderPrimary">
+                        <div class="cmnHeader cardContainerHeader">
+                          <div class="cmnHeaderTitleArea gapSm">
+                            <h3 class="cmnHeaderTitle">M+12 월별 BR 변화</h3>
+                            <span class="badge etc onlyRead">읽기 전용</span>
+                            <!-- 수정 : 20261201 / v2.0 -->
+                            <!--
+                            <dl class="dlist type4 row colon border bg caseBrHeader">
+                              <div class="row">
+                                <dt>목표 BR</dt>
+                                <dd><strong class="fontRed">80%</strong></dd>
+                              </div>
+                            </dl>
+                            -->
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="buttons">
+                              <span class="badge deadline case1">11/27(금) 00:00 마감</span><!-- 수정 : 20261201 / v2.0 -->
+                              <span class="badge deadline case2">11/27(금) 00:00 마감됨</span><!-- 수정 : 20261201 / v2.0 -->
+                              <!-- <button type="button" class="button outlined sm assistive iconPre buttonUpload">신규 버전 업로드</button> --><!-- 수정 : 20261201 / v2.0 -->
+                              <!-- <button type="button" class="button outlined sm assistive iconPre buttonDownload">신규 버전 양식 다운로드</button> --><!-- 수정 : 20261201 / v2.0 -->
+                              <button type="button" class="button outlined sm primary iconPre buttonDownload">전체 버전 다운로드</button>
+                              <button type="button" class="button outlined sm primary iconPre buttonDownload iconSuf buttonSpinner1" disabled>다운로드 중</button><!-- 수정 : 20261201 / v2.0 -->
+                            </div>
+                          </div>
+                        </div>
+                        <div class="cardContainerBody">
+                          <div class="tables tablesScrollX caseMainResourceBrM12">
+                            <table class="table data border"><!-- 수정 : 20261022 / 클래스 -->
+                              <thead>
+                                <tr>
+                                  <th class="fixedCell left1 th1 tal borderRight"><span class="colInner">구분</span></th>
+                                  <th><span class="colInner">26/09</span></th>
+                                  <th><span class="colInner">26/10</span></th>
+                                  <th><span class="colInner">26/11</span></th>
+                                  <th><span class="colInner">26/12</span></th>
+                                  <th><span class="colInner">27/01</span></th>
+                                  <th><span class="colInner">27/02</span></th>
+                                  <th><span class="colInner">27/03</span></th>
+                                  <th><span class="colInner">27/04</span></th>
+                                  <th><span class="colInner">27/05</span></th>
+                                  <th><span class="colInner">27/06</span></th>
+                                  <th><span class="colInner">27/07</span></th>
+                                  <th><span class="colInner">27/08</span></th>
+                                  <th class="fixedCell right2 borderLeft borderRight rightFirst"><span class="colInner">당해년도</span></th>
+                                  <th class="fixedCell right1"><span class="colInner">버전</span></th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr class="isWatching">
+                                  <th class="fixedCell left1 th1 tal borderRight">
+                                    <span class="colInner">기존 BR</span>
+                                  </th>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">85.7%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">0.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">57.1%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">0.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">0.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">0.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="fixedCell right2 borderLeft borderRight rightFirst">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">46.0%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="fixedCell right1">
+                                    <span class="colInner">
+                                      <button type="button" class="button outlined sm primary">불러오기</button>
+                                    </span>
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //container : M+12 월별 BR 변화 -->
+                      <!-- //case : 팀장 ============================== -->
+
+                    </div>
+                  </section>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+
+<script>
+  // onload
+  window.addEventListener('DOMContentLoaded', () => {
+    // table x scroll
+    new TableScroller({
+      className: 'tablesScrollX'
+    });
+  });
+</script>
+</html>

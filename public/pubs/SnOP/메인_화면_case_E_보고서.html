@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader xl">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">부문간 S&amp;OP</h2>
+                  </div>
+                  <div class="cmnHeaderSideArea panelRightButtonSpacing">
+                    <div class="dropdown">
+                      <button class="dropdownButton">26년도 10월</button>
+                      <!-- root menu -->
+                      <div class="dropdownMenu">
+                        <ul class="dropdownMenuInner">
+                          <li class="menuItem">
+                            <button class="menuButton">옵션1</button>
+                          </li>
+                          <li class="menuItem">
+                            <button class="menuButton">옵션2</button>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="buttons">
+                      <button type="button" class="button outlined assistive iconPre buttonModify">편집</button>
+                      <button type="button" class="button outlined assistive">취소</button>
+                      <button type="button" class="button solid primary">완료</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyMainSnop">
+                  <section class="section">
+                    <div class="cards wrapper">
+
+                      <strong class="tempGuideTitle">editor</strong>
+
+                      <!-- container : 보고서 / case : editor -->
+                      <div class="cardContainer border borderPrimary sectionReport">
+                        <div class="cmnHeader cardContainerHeader">
+                          <div class="cmnHeaderTitleArea">
+                            <h3 class="cmnHeaderTitle">보고서</h3>
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="itemGroupA">
+                              <div class="item">
+                                <div class="fieldsetItem">
+                                  <label class="title">버전</label>
+                                  <div class="dropdown sm">
+                                    <button class="dropdownButton" disabled>버전 없음</button>
+                                  </div>
+                                  <div class="dropdown sm">
+                                    <button class="dropdownButton">V3 · 10-12 09:10</button>
+                                    <!-- root menu -->
+                                    <div class="dropdownMenu">
+                                      <ul class="dropdownMenuInner">
+                                        <li class="menuItem">
+                                          <button class="menuButton">V3 · 10-12 09:10</button>
+                                        </li>
+                                        <li class="menuItem">
+                                          <button class="menuButton">V3 · 10-12 09:10</button>
+                                        </li>
+                                      </ul>
+                                    </div>
+                                  </div>
+                                  <div class="dropdown sm">
+                                    <button class="dropdownButton">V3 · 작업 중  · 박부문</button>
+                                    <!-- root menu -->
+                                    <div class="dropdownMenu">
+                                      <ul class="dropdownMenuInner">
+                                        <li class="menuItem">
+                                          <button class="menuButton">V3 · 작업 중  · 박부문</button>
+                                        </li>
+                                        <li class="menuItem">
+                                          <button class="menuButton">V3 · 작업 중  · 박부문</button>
+                                        </li>
+                                      </ul>
+                                    </div>
+                                  </div>
+                                  <button type="button" class="button sm outlined assistive">삭제</button>
+                                </div>
+                              </div>
+                              <div class="item">
+                                <div class="buttons">
+                                  <button type="button" class="button sm outlined assistive iconPre buttonScatterPlot">점도표 보기</button>
+                                  <button type="button" class="button sm outlined assistive iconPre buttonRecommend">아젠다 추천</button>
+                                  <button type="button" class="button sm outlined assistive iconPre buttonUpload">SCM 초안 불러오기</button>
+                                  <button type="button" class="button sm outlined primary iconPre buttonAiSet">AI 작성</button>
+                                  <button type="button" class="button sm outlined assistive iconPre buttonDistribute">바탕 초안 배포</button>
+                                  <button type="button" class="button sm outlined assistive iconPre buttonDownload">HTML 다운로드</button>
+                                </div>
+                              </div>
+                              <div class="item">
+                                <div class="buttons">
+                                  <button type="button" class="button sm outlined assistive">취소</button>
+                                  <button type="button" class="button sm outlined assistive" data-tooltip="작성 중인 내용을 현재 버전에 저장합니다.">저장</button><!-- 수정 20261124 / 추가 -->
+                                </div>
+                              </div>
+                              <div class="item">
+                                <div class="buttons">
+                                  <button type="button" class="button sm solid primary" data-tooltip="현재 내용으로 새 버전을 생성합니다.">완료</button><!-- 수정 20261124 / 툴팁 -->
+                                </div>
+                              </div>
+                              <div class="item">
+                                <div class="buttons">
+                                  <button type="button" class="button sm outlined assistive iconPre buttonModify">편집</button>
+                                  <button type="button" class="button sm solid primary">확정</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="cardContainerBody">
+                          <div class="editorWrapper">
+                            editor 영역
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //container : 보고서 / case : editor -->
+                      
+                      <strong class="tempGuideTitle">부문장, AI SCM 담당자</strong>
+
+                      <!-- container : 보고서 / case : nodata / 부문장, AI SCM 담당자 -->
+                      <div class="cardContainer border borderPrimary sectionReport">
+                        <div class="cmnHeader cardContainerHeader">
+                          <div class="cmnHeaderTitleArea">
+                            <h3 class="cmnHeaderTitle">보고서</h3>
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="itemGroupA">
+                              <div class="item">
+                                <div class="buttons">
+                                  <button type="button" class="button sm outlined assistive iconPre buttonScatterPlot">점도표 보기</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="cardContainerBody">
+                          <div class="nodataBox typeNodata bg border CaseAiReport"><!-- 수정 : 20261202 / v0.3 -->
+                            <div class="innerBody">
+                              <p class="text search">작성된 보고서가 없습니다.</p>
+                            </div>
+                            <div class="reportStart case2">
+                              <div class="middleArea">
+                                <!-- 수정 : 20261202 / v0.3 -->
+                                <div class="stepGroups">
+                                  <div class="labelArea"></div>
+                                  <div class="labelArea caseAi">
+                                    <span class="textIcon ai primary2">AI 초안 생성</span>
+                                  </div>
+                                  <div class="buttonList">
+                                    <button type="button" class="case1">빈 문서로 시작</button>
+                                  </div>
+                                  <div class="buttonList">
+                                    <button type="button" class="case3">아젠다로 시작</button>
+                                    <button type="button" class="case4">자료 첨부 후 작성</button>
+                                  </div>
+                                </div>
+                                <!-- //수정 : 20261202 / v0.3 -->
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //container : 보고서 / case : nodata / 부문장, AI SCM 담당자 -->
+
+                      <strong class="tempGuideTitle">CCO CEO</strong>
+
+                      <!-- container : 보고서 / case : nodata / CCO CEO -->
+                      <div class="cardContainer border borderPrimary sectionReport">
+                        <div class="cmnHeader cardContainerHeader">
+                          <div class="cmnHeaderTitleArea">
+                            <h3 class="cmnHeaderTitle">보고서</h3>
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="itemGroupA">
+                              <div class="item">
+                                <div class="buttons">
+                                  <button type="button" class="button sm outlined assistive iconPre buttonScatterPlot">점도표 보기</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="cardContainerBody">
+                          <div class="nodataBox typeNodata bg border">
+                            <div class="innerBody">
+                              <p class="text search">전사 보고서 확정 전입니다.</p>
+                            </div>
+                          </div>
+                          <div class="nodataBox typeNodata bg border">
+                            <div class="innerBody">
+                              <p class="text search">제조서비스부문 보고서 확정 전입니다.</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //container : 보고서 / case : nodata / CCO CEO -->
+
+                    </div>
+                  </section>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+
+      <!-- panel : panelRight -->
+      <!-- ==============================
+        #상태
+          - open  : .panel.isOpen
+          - close : .panel.isCollapsed
+      ============================== -->
+      <div class="panel panelRight panelAiChat typeReource" id="panelAiChat">
+        <!-- panelHandleArea-->
+        <div class="panelHandleArea">
+          <div class="panelToggleButtonArea">
+            <div class="buttons top">
+              <button type="button" class="button iconOnly buttonAichatOpen" data-panel-target="panelAiChat" data-panel-action="open">AI Chat 열기</button>
+            </div>
+          </div>
+          <div class="resizeHandle"></div>
+        </div>
+        <!-- //panelHandleArea-->
+
+        <div class="panelContainer">
+          <div class="cmnHeader panelHeader border">
+            <div class="cmnHeaderTitleArea">
+              <strong class="cmnHeaderTitle">인력 투입 현황</strong>
+            </div>
+            <div class="cmnHeaderSideArea">
+              <div class="buttons">
+                <button type="button" class="button iconOnly buttonPanelClose" data-panel-target="panelAiChat" data-panel-action="close">AI Chat 닫기</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- panelBody -->
+          <div class="panelBody">
+            <!-- panel 본문 -->
+            <div class="innerBody">
+              본문
+            </div>
+            <!-- //panel 본문 -->
+          </div>
+          <!-- //panelBody -->
+        </div>
+      </div>
+      <!-- //panel : panelRight -->
+    </div>
+  </div>
+</body>
+
+<script>
+// onload
+window.addEventListener('DOMContentLoaded', () => {
+  const panelManager = new PanelManager();
+  panelManager.create(
+    '#panelAiChat', {
+      defaultOpen: false,
+      defaultWidth: 512,
+      minWidth: 460,
+      maxWidth: 800,
+      contentMinWidth: 1008,
+      storageKey: 'aiChat',
+      persistWidth: true,
+      restoreWidth: false,
+      autoFit: {
+        enabled: false,
+        applyConstraints: false,
+      },
+    }
+  );
+  window.app = window.app || {};
+  window.app.panelManager = panelManager;
+  
+  // Dropdown
+  Dropdown.initAll();
+
+  // Tooltip
+  new Tooltip();
+});
+</script>
+</html>

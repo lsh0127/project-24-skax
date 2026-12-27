@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader xl">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">리소스 관리</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyMainResource">
+                  <section class="section">
+                    <div class="cards wrapper">
+
+                      <!-- container : 조직별 BR 변화 -->
+                      <div class="cardContainer border borderPrimary">
+                        <div class="cmnHeader cardContainerHeader">
+                          <div class="cmnHeaderTitleArea gapSm">
+                            <h3 class="cmnHeaderTitle">조직별 BR 변화</h3>
+                            <span class="badge etc onlyRead">읽기 전용</span>
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="buttons">
+                              <span class="badge deadline case1">11/27(금) 00:00 마감</span>
+                              <button type="button" class="button outlined sm primary iconPre buttonDownload">전체 버전 다운로드</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="cardContainerBody">
+                          <div class="tables tablesScrollX caseMainResourceBr">
+                            <table class="table data border"><!-- 수정 : 20261022 / 클래스 변경 -->
+                              <thead>
+                                <tr>
+                                  <th class="fixedCell left1 th1 tal borderRight"><span class="colInner">구분</span></th>
+                                  <th role="button"><span class="colInner">Enterprise Solution2 본부</span></th>
+                                  <th role="button" class="isSelected"><span class="colInner">AX ERP서비스 1팀</span></th>
+                                  <th role="button" class="isSelected"><span class="colInner">AX ERP서비스 2팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 3팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 4팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 5팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 6팀</span></th>
+                                  <th role="button"><span class="colInner">AX ERP서비스 7팀</span></th>
+                                  <th class="fixedCell right1 borderLeft rightFirst"><span class="colInner">버전</span></th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr class="isWatching">
+                                  <td class="fixedCell left1 th1 tal borderRight">
+                                    <span class="colInner">
+                                      <div class="columnBox"><!-- 수정 : 20261022 / 추가 -->
+                                        <button type="button" class="button transparent iconPre buttonAccordion triangleDeep10 isCollapse" onclick="toggleGroup(this, 'groupA-Depth1', 'table-row')">V1</button>
+                                        <div class="itemGroupA">
+                                          <span class="item">2건</span>
+                                          <span class="item">09/04 13:41</span>
+                                        </div>
+                                      </div>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">85.7%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="isSelected">
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex isDown">8.2%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">100.0%</span>
+                                        <span class="rateIndex isUp">14.3%</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">0.0%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <span class="valueBox">
+                                        <span class="valueIndex">42.9%</span>
+                                        <span class="rateIndex">-</span>
+                                      </span>
+                                    </span>
+                                  </td>
+                                  <td class="fixedCell right right1 borderLeft rightFirst">
+                                    <span class="colInner">
+                                      <button type="button" class="button outlined sm primary">불러오기</button>
+                                      <button type="button" class="button outlined sm primary">BR 반영</button>
+                                      <button type="button" class="button outlined sm assistive">삭제</button>
+                                    </span>
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //container : 조직별 BR 변화 -->
+
+                      <!-- container : 투입 계획 -->
+                      <div class="cardContainer border borderPrimary isLoading"><!-- 수정 : 20261022 / 클래스 (로딩 중일때만 .isLoading 추가) -->
+                        <!-- loading -->
+                        <div class="nodataBox typeLoading caseOverlap">
+                          <div class="innerBody">
+                            <span class="title icon1"><strong class="fontPrimary">리소스데이터를 불러오는 중</strong>입니다</span>
+                            <div class="rotationMotionItem type2">
+                              <ul>
+                                <li class="isFin">
+                                  <div class="inner">
+                                    <span class="rotatingText">프로젝트 투입 계획을 불러오고 있어요</span>
+                                  </div>
+                                </li>
+                                <li class="isIng">
+                                  <div class="inner">
+                                    <span class="rotatingText">가용 인력 M/M을 계산하고 있어요</span>
+                                  </div>
+                                </li>
+                                <li class="isWait">
+                                  <div class="inner">
+                                    <span class="rotatingText">인력별 보기 데이터를 준비하고 있어요</span>
+                                  </div>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- //loading -->
+
+                        <div class="cmnHeader cardContainerHeader">
+                          <div class="cmnHeaderTitleArea">
+                            <h3 class="cmnHeaderTitle">투입 계획<button class="button iconOnly buttonTooltip5" role="tooltip">툴팁</button></h3>
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="buttons">
+                              <span class="badge etc waitingCount">반영 대기 1건</span>
+                              <button type="button" class="button sm iconPre solid primary buttonPlay">시뮬레이션 진행</button>
+                              <button type="button" class="button sm iconPre outlined assistive buttonRefresh">초기화</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="cardContainerBody">
+                          내용
+                        </div>
+                      </div>
+                      <!-- //container : 투입 계획 -->
+
+                    </div>
+                  </section>
+                </div>
+                <!-- //bodyContents -->
+
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+
+<script>
+// onload
+window.addEventListener('DOMContentLoaded', () => {
+  // table x scroll
+  new TableScroller({
+    className: 'tablesScrollX'
+  });
+});
+</script>
+ </html>

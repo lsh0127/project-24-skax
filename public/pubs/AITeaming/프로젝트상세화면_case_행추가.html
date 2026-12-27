@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader lg">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">프로젝트 정보</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyProjectDetail">
+                  <section class="section flex1">
+                    <div class="cards wrapper flex1">
+                      <div class="cardContainerWrapper">
+                        <div class="cmnHeader">
+                          <div class="cmnHeaderTitleArea">
+                            <strong class="cmnHeaderTitle">담당 팀원</strong>
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="buttons">
+                              <button type="button" class="button outlined assistive md iconPre buttonUpload">PROMIS 보내기</button>
+                              <button type="button" class="button outlined assistive md iconPre buttonDownload">엑셀 다운로드</button>
+                              <button type="button" class="button outlined primary md iconPre buttonAiSet">AI 추천 조건 설정</button><!-- 수정 : 20261030 / 클래스 -->
+                            </div>
+                          </div>
+                        </div>
+              
+                        <div class="cardContainer border borderPrimary flex1"><!-- 수정 : 20261030 / 추가 -->
+                          
+                          <strong class="tempGuideTitle">구성</strong>
+
+                          <!-- case / 행추가 / 기본 구성 -->
+                          <div class="fieldsets bg row typeAddAssign">
+                            <dl class="fieldset type2">
+                              <div class="col step1">
+                                <dt>
+                                  <label><strong class="fontPrimary">1</strong>단위업무 선택</label>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBox">
+                                      <div class="dropdown">
+                                        <button class="dropdownButton">단위업무</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">직접입력</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                      <input type="text" class="fieldOver" placeholder="직접입력" style="display: none;" >
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <div class="fieldBox">
+                                      <div class="inputBox clickable" role="button">
+                                        <input type="text" placeholder="역할명 검색" readonly />
+                                      </div>
+                                      <div class="sideArea">
+                                        <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step2">
+                                <dt>
+                                  <label><strong class="fontPrimary">2</strong>투입 정보</label>
+                                  <button class="button iconOnly buttonTooltip3" data-tooltip="금액은 'step3 인력배정을 완료하면 입력됩니다">툴팁</button>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBox caseAssign"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="dropdown">
+                                        <button class="dropdownButton">Assign type</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">Full-time</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">Part-time</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox period casePeriod"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="inputBox">
+                                        <input type="text" placeholder="yyyy.mm.dd" />
+                                        <button type="button" class="button iconOnly buttonCalendar">입력 삭제</button>
+                                      </div>
+                                      <div class="inputBox">
+                                        <input type="text" placeholder="yyyy.mm.dd" />
+                                        <button type="button" class="button iconOnly buttonCalendar">입력 삭제</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <div class="fieldBox caseMM"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="inputBox">
+                                        <input type="text" readonly />
+                                        <span class="unit">M/M</span>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox casePrice"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="inputBox">
+                                        <input type="text" readonly />
+                                        <span class="unit">금액(KRW)</span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step3">
+                                <dt>
+                                  <label><strong class="fontPrimary">3</strong>인력 배정</label>
+                                  <div class="sideArea">
+                                    <span class="textBullet star text">인력 배정을 위해 필요한 조건을 선택하세요.</span><!-- 수정 : 20261110 / 클래스 -->
+                                  </div>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBoxCard">
+                                      <div class="fieldBox">
+                                        <div class="dropdown">
+                                          <button class="dropdownButton">P레벨</button>
+                                          <!-- root menu -->
+                                          <div class="dropdownMenu">
+                                            <ul class="dropdownMenuInner">
+                                              <li class="menuItem">
+                                                <button class="menuButton">옵션1</button>
+                                              </li>
+                                              <li class="menuItem">
+                                                <button class="menuButton">옵션2</button>
+                                              </li>
+                                            </ul>
+                                          </div>
+                                        </div>
+                                      </div>
+                                      <button type="button" class="button outlined md primary">Skill-set 검색</button>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step4">
+                                <dt>
+                                  <label><strong class="fontPrimary">4</strong>팀원 지정</label>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <button type="button" class="button primary outlined md iconPre buttonAi widthFit">AI추천</button>
+                                    <button type="button" class="button assistive outlined md widthFit">직접입력</button>
+                                    <div class="fieldBox">
+                                      <div class="inputBox">
+                                        <input type="text" value="TBD (P1) Software Development | Front-end Development(3)" />
+                                        <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <button type="button" class="button assistive outlined md widthFit isSelected">TBD</button>
+                                    <div class="fieldBox">
+                                      <div class="inputBox" role="button">
+                                        <input type="text" placeholder="조직 선택" />
+                                      </div>
+                                      <div class="sideArea">
+                                        <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox">
+                                      <div class="dropdown">
+                                        <button class="dropdownButton">직급 선택</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션2</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                            </dl>
+                            <div class="fieldsetFooter">
+                              <div class="buttons"><!-- 수정 : 20261110 / 추가 -->
+                                <button type="button" class="button assistive outlined md">프로필 보기</button>
+                              </div>
+                              <div class="buttons">
+                                <button type="button" class="button assistive outlined md">취소</button>
+                                <button type="button" class="button primary solid md">등록</button>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //case / 행추가 / 기본 구성 -->
+
+                          <hr />
+                          <strong class="tempGuideTitle">1단위업무선택</strong>
+
+                          <!-- case / 행추가 / 1단위업무선택 -->
+                          <div class="fieldsets bg row typeAddAssign">
+                            <dl class="fieldset type2">
+                              <div class="col step1">
+                                <dt>
+                                  <label><strong class="fontPrimary">1</strong>단위업무 선택</label>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBox">
+                                      <div class="dropdown"><!-- 수정 : 20261110 / 클래스 -->
+                                        <button class="dropdownButton">단위업무</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">직접입력</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                      <input type="text" class="fieldOver" placeholder="직접입력" style="display: none;" >
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <div class="fieldBox">
+                                      <div class="inputBox clickable" role="button">
+                                        <input type="text" placeholder="역할명 검색" />
+                                      </div>
+                                      <div class="sideArea">
+                                        <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step2">
+                                <dt>
+                                  <label><strong class="fontPrimary">2</strong>투입 정보</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step3">
+                                <dt>
+                                  <label><strong class="fontPrimary">3</strong>인력 배정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step4">
+                                <dt>
+                                  <label><strong class="fontPrimary">4</strong>팀원 지정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                            </dl>
+                            <div class="fieldsetFooter">
+                              <div class="buttons">
+                                <button type="button" class="button assistive outlined md">취소</button>
+                                <button type="button" class="button primary solid md">등록</button>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //case / 행추가 / 1단위업무선택 -->
+
+                          <!-- case / 행추가 / 1단위업무선택 : 직접입력 -->
+                          <div class="fieldsets bg row typeAddAssign">
+                            <dl class="fieldset type2">
+                              <div class="col step1">
+                                <dt>
+                                  <label><strong class="fontPrimary">1</strong>단위업무 선택</label>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBox">
+                                      <div class="dropdown"><!-- 수정 : 20261110 / 클래스 -->
+                                        <button class="dropdownButton">단위업무</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">직접입력</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                      <input type="text" class="fieldOver" placeholder="직접입력" style="display: block;" >
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <div class="fieldBox">
+                                      <div class="inputBox clickable" role="button">
+                                        <input type="text" placeholder="역할명 검색" readonly />
+                                      </div>
+                                      <div class="sideArea">
+                                        <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step2">
+                                <dt>
+                                  <label><strong class="fontPrimary">2</strong>투입 정보</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step3">
+                                <dt>
+                                  <label><strong class="fontPrimary">3</strong>인력 배정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step4">
+                                <dt>
+                                  <label><strong class="fontPrimary">4</strong>팀원 지정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                            </dl>
+                            <div class="fieldsetFooter">
+                              <div class="buttons">
+                                <button type="button" class="button assistive outlined md">취소</button>
+                                <button type="button" class="button primary solid md">등록</button>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //case / 행추가 / 1단위업무선택 : 직접입력 -->
+
+                          <hr />
+                          <strong class="tempGuideTitle">2투입정보</strong>
+
+                          <!-- case / 행추가 / 2투입정보 -->
+                          <div class="fieldsets bg row typeAddAssign">
+                            <dl class="fieldset type2">
+                              <div class="col step1">
+                                <dt>
+                                  <label><strong class="fontPrimary">1</strong>단위업무 선택</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step2">
+                                <dt>
+                                  <label><strong class="fontPrimary">2</strong>투입 정보</label>
+                                  <button class="button iconOnly buttonTooltip3" data-tooltip="금액은 'step3 인력배정을 완료하면 입력됩니다">툴팁</button>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBox caseAssign"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="dropdown"><!-- 수정 : 20261110 / 클래스 -->
+                                        <button class="dropdownButton">Assign type</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션2</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox period casePeriod"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="inputBox">
+                                        <input type="text" placeholder="yyyy.mm.dd" />
+                                        <button type="button" class="button iconOnly buttonCalendar">입력 삭제</button>
+                                      </div>
+                                      <div class="inputBox">
+                                        <input type="text" placeholder="yyyy.mm.dd" />
+                                        <button type="button" class="button iconOnly buttonCalendar">입력 삭제</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <div class="fieldBox caseMM"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="inputBox">
+                                        <input type="text" readonly />
+                                        <span class="unit">M/M</span>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox casePrice"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="inputBox">
+                                        <input type="text" readonly />
+                                        <span class="unit">금액(KRW)</span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step3">
+                                <dt>
+                                  <label><strong class="fontPrimary">3</strong>인력 배정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step4">
+                                <dt>
+                                  <label><strong class="fontPrimary">4</strong>팀원 지정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                            </dl>
+                            <div class="fieldsetFooter">
+                              <div class="buttons">
+                                <button type="button" class="button assistive outlined md">취소</button>
+                                <button type="button" class="button primary solid md">등록</button>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //case / 행추가 / 2투입정보 -->
+
+                          <!-- case / 행추가 / 2투입정보 -->
+                          <div class="fieldsets bg row typeAddAssign">
+                            <dl class="fieldset type2">
+                              <div class="col step1">
+                                <dt>
+                                  <label><strong class="fontPrimary">1</strong>단위업무 선택</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step2">
+                                <dt>
+                                  <label><strong class="fontPrimary">2</strong>투입 정보</label>
+                                  <button class="button iconOnly buttonTooltip3" data-tooltip="금액은 'step3 인력배정을 완료하면 입력됩니다">툴팁</button>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBox caseAssign"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="dropdown"><!-- 수정 : 20261110 / 클래스 -->
+                                        <button class="dropdownButton">Assign type</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션2</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox period casePeriod"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="inputBox">
+                                        <input type="text" placeholder="yyyy.mm.dd" />
+                                        <button type="button" class="button iconOnly buttonCalendar">입력 삭제</button>
+                                      </div>
+                                      <div class="inputBox">
+                                        <input type="text" placeholder="yyyy.mm.dd" />
+                                        <button type="button" class="button iconOnly buttonCalendar">입력 삭제</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <div class="fieldBox caseMH"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="inputBox">
+                                        <input type="text" />
+                                        <span class="unit">M/H</span>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox caseMM"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="inputBox">
+                                        <input type="text" readonly />
+                                        <span class="unit">M/M</span>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox casePrice"><!-- 수정 : 20261110 / 클래스 -->
+                                      <div class="inputBox">
+                                        <input type="text" casePrice />
+                                        <span class="unit">금액(KRW)</span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step3">
+                                <dt>
+                                  <label><strong class="fontPrimary">3</strong>인력 배정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step4">
+                                <dt>
+                                  <label><strong class="fontPrimary">4</strong>팀원 지정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                            </dl>
+                            <div class="fieldsetFooter">
+                              <div class="buttons">
+                                <button type="button" class="button assistive outlined md">취소</button>
+                                <button type="button" class="button primary solid md">등록</button>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //case / 행추가 / 2투입정보 -->
+
+                          <hr />
+                          <strong class="tempGuideTitle">3인력배정</strong>
+
+                          <!-- case / 행추가 / 3인력배정 : 인력 미배정 -->
+                          <div class="fieldsets bg row typeAddAssign">
+                            <dl class="fieldset type2">
+                              <div class="col step1">
+                                <dt>
+                                  <label><strong class="fontPrimary">1</strong>단위업무 선택</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step2">
+                                <dt>
+                                  <label><strong class="fontPrimary">2</strong>투입 정보</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step3">
+                                <dt>
+                                  <label><strong class="fontPrimary">3</strong>인력 배정</label>
+                                  <div class="sideArea">
+                                    <span class="textBullet star text">인력 배정을 위해 필요한 조건을 선택하세요.</span><!-- 수정 : 20261110 / 클래스 -->
+                                  </div>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <div class="fieldBoxCard">
+                                      <div class="fieldBox">
+                                        <div class="dropdown"><!-- 수정 : 20261110 / 클래스 -->
+                                          <button class="dropdownButton">P레벨</button>
+                                          <!-- root menu -->
+                                          <div class="dropdownMenu">
+                                            <ul class="dropdownMenuInner">
+                                              <li class="menuItem">
+                                                <button class="menuButton">옵션1</button>
+                                              </li>
+                                              <li class="menuItem">
+                                                <button class="menuButton">옵션2</button>
+                                              </li>
+                                            </ul>
+                                          </div>
+                                        </div>
+                                      </div>
+                                      <button type="button" class="button outlined md primary">Skill-set 검색</button>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col step4">
+                                <dt>
+                                  <label><strong class="fontPrimary">4</strong>팀원 지정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                            </dl>
+                            <div class="fieldsetFooter">
+                              <div class="buttons">
+                                <button type="button" class="button assistive outlined md">취소</button>
+                                <button type="button" class="button primary solid md">등록</button>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //case / 행추가 / 3인력배정 : 인력 미배정 -->
+                          
+                          <hr />
+                          <strong class="tempGuideTitle">4팀원 지정 (case 1~5)</strong>
+
+                          <!-- case / 행추가 / 4팀원 지정 : Case 1. Case 2. -->
+                          <div class="fieldsets bg row typeAddAssign">
+                            <dl class="fieldset type2">
+                              <div class="col step1">
+                                <dt>
+                                  <label><strong class="fontPrimary">1</strong>단위업무 선택</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step2">
+                                <dt>
+                                  <label><strong class="fontPrimary">2</strong>투입 정보</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step3">
+                                <dt>
+                                  <label><strong class="fontPrimary">3</strong>인력 배정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step4">
+                                <dt>
+                                  <label><strong class="fontPrimary">4</strong>팀원 지정</label>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <button type="button" class="button primary outlined md iconPre buttonAi widthFit">AI추천</button>
+                                    <button type="button" class="button assistive outlined md widthFit">직접입력</button>
+                                    <div class="fieldBox">
+                                      <div class="inputBox">
+                                        <input type="text" value="TBD (P1) Software Development | Front-end Development(3)" />
+                                        <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <button type="button" class="button assistive outlined md widthFit isSelected">TBD</button>
+                                    <div class="fieldBox">
+                                      <div class="inputBox" role="button">
+                                        <input type="text" placeholder="조직 선택" />
+                                      </div>
+                                      <div class="sideArea">
+                                        <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox">
+                                      <div class="dropdown">
+                                        <button class="dropdownButton">직급 선택</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션2</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                            </dl>
+                            <div class="fieldsetFooter">
+                              <div class="buttons"><!-- 수정 : 20261110 / 추가 -->
+                                <button type="button" class="button assistive outlined md">프로필 보기</button>
+                              </div>
+                              <div class="buttons">
+                                <button type="button" class="button assistive outlined md">취소</button>
+                                <button type="button" class="button primary solid md">등록</button>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //case / 행추가 / 4팀원 지정 : Case 1. Case 2. -->
+
+                          <!-- case / 행추가 / 4팀원 지정 : Case3. 인력 배정 후_승인완료 -->
+                          <div class="fieldsets bg row typeAddAssign">
+                            <dl class="fieldset type2">
+                              <div class="col step1">
+                                <dt>
+                                  <label><strong class="fontPrimary">1</strong>단위업무 선택</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step2">
+                                <dt>
+                                  <label><strong class="fontPrimary">2</strong>투입 정보</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step3">
+                                <dt>
+                                  <label><strong class="fontPrimary">3</strong>인력 배정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step4">
+                                <dt>
+                                  <label><strong class="fontPrimary">4</strong>팀원 지정</label>
+                                  <div class="sideArea">
+                                    <span class="textBullet star text">투입중, 투입확정 상태의 역할은 배정 취소 후 수정이 가능합니다.</span><!-- 수정 : 20261110 / 클래스 -->
+                                  </div>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <button type="button" class="button primary outlined md iconPre buttonAi widthFit">AI추천</button>
+                                    <button type="button" class="button assistive outlined md widthFit">직접입력</button>
+                                    <div class="fieldBox">
+                                      <div class="inputBox">
+                                        <input type="text" value="홍길동 (P1) Software Development | Front-end Development(3)" disabled />
+                                        <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <button type="button" class="button assistive outlined md widthFit">TBD</button>
+                                    <div class="fieldBox">
+                                      <div class="inputBox" role="button">
+                                        <input type="text" placeholder="조직 선택" disabled />
+                                      </div>
+                                      <div class="sideArea">
+                                        <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox">
+                                      <div class="dropdown">
+                                        <button class="dropdownButton" disabled>직급 선택</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션2</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                            </dl>
+                            <div class="fieldsetFooter">
+                              <div class="buttons"><!-- 수정 : 20261110 / 추가 -->
+                                <button type="button" class="button assistive outlined md">프로필 보기</button>
+                              </div>
+                              <div class="buttons">
+                                <button type="button" class="button assistive outlined md">취소</button>
+                                <button type="button" class="button assistive outlined md">수정</button>
+                                <button type="button" class="button primary outlined md">삭제</button>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //case / 행추가 / 4팀원 지정 : Case3. 인력 배정 후_승인완료 -->
+
+                          <!-- case / 행추가 / 4팀원 지정 : Case4. case5. 인력 배정 후_취소 대기중 -->
+                          <div class="fieldsets bg row typeAddAssign">
+                            <dl class="fieldset type2">
+                              <div class="col step1">
+                                <dt>
+                                  <label><strong class="fontPrimary">1</strong>단위업무 선택</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step2">
+                                <dt>
+                                  <label><strong class="fontPrimary">2</strong>투입 정보</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step3">
+                                <dt>
+                                  <label><strong class="fontPrimary">3</strong>인력 배정</label>
+                                </dt>
+                                <dd></dd>
+                              </div>
+                              <div class="col step4">
+                                <dt>
+                                  <label><strong class="fontPrimary">4</strong>팀원 지정</label>
+                                  <div class="sideArea">
+                                    <span class="textBullet star text">배정 취소 승인 대기 중 입니다.</span><!-- 수정 : 20261110 / 클래스 -->
+                                  </div>
+                                </dt>
+                                <dd>
+                                  <div class="row">
+                                    <button type="button" class="button primary outlined md iconPre buttonAi widthFit">AI추천</button>
+                                    <button type="button" class="button assistive outlined md widthFit">직접입력</button>
+                                    <div class="fieldBox">
+                                      <div class="inputBox">
+                                        <input type="text" value="홍길동 (P1) Software Development | Front-end Development(3)" disabled />
+                                        <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="row">
+                                    <button type="button" class="button assistive outlined md widthFit">TBD</button>
+                                    <div class="fieldBox">
+                                      <div class="inputBox" role="button">
+                                        <input type="text" placeholder="조직 선택" disabled />
+                                      </div>
+                                      <div class="sideArea">
+                                        <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                      </div>
+                                    </div>
+                                    <div class="fieldBox">
+                                      <div class="dropdown">
+                                        <button class="dropdownButton" disabled>직급 선택</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션2</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                            </dl>
+                            <div class="fieldsetFooter">
+                              <div class="buttons"><!-- 수정 : 20261110 / 추가 -->
+                                <button type="button" class="button assistive outlined md">프로필 보기</button>
+                              </div>
+                              <div class="buttons">
+                                <button type="button" class="button assistive outlined md">취소</button>
+                                <button type="button" class="button primary solid md">승인 요청 취소</button>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //case / 행추가 / 4팀원 지정 : Case4. 인력 배정 후_취소 대기중 -->
+                          
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+
+<script>
+// onload
+window.addEventListener('DOMContentLoaded', () => {
+  // Tooltip
+  new Tooltip();
+
+  // Dropdown
+  Dropdown.initAll();
+});
+</script>
+</html>

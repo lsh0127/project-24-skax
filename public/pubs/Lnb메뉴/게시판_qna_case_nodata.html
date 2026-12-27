@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader xl">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">Q &amp; A</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyBoard">
+                  <section class="section type2">
+                    <div class="tables">
+                      <div class="cmnHeader tableHeader">
+                        <div class="cmnHeaderTitleArea">
+                          <h2 class="cmnHeaderTitle">전체 목록</h2>
+                          <span class="textCountItem">총<span class="count"><em class="num primary">100</em>건</span></span>
+                        </div>
+                        <div class="cmnHeaderSideArea">
+                          <div class="fieldsetItems row typeSearch">
+                            <div class="fieldsetItem">
+                              <label class="title blind">검색</label>
+                              <div class="fieldBox md">
+                                <div class="inputBox">
+                                  <input type="text" placeholder="검색어를 입력하세요.">
+                                  <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                </div>
+                                <div class="sideArea">
+                                  <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                </div>
+                              </div>
+                              <button type="button" class="button primary solid md">문의하기</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- case : 검색결과 없음 ========== -->
+                      <div class="nodataBox typeReg bg border icon2">
+                        <div class="innerBody">
+                          <span class="text">등록된 Q&amp;A가 없습니다.</span>
+                        </div>
+                      </div>
+                      <!-- //case : 검색결과 없음 ========== -->
+                    </div>
+                  </section>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+</html>

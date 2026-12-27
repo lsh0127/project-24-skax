@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                본문
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+                <!-- modal : 검색하기 -->
+                <div class="dimmed">
+                  <div class="modal sm hgtLg">
+                    <div class="cmnHeader modalHeader">
+                      <div class="cmnHeaderTitleArea">
+                        <h1 class="cmnHeaderTitle">프로젝트 3 · TBD 인력 지정</h1>
+                      </div>
+                      <div class="cmnHeaderSideArea">
+                        <div class="buttons">
+                          <button type="button" class="button iconOnly buttonClose">팝업 닫기</button>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <!-- modalBody : 본문 -->
+                    <div class="modalBody">
+                      <div class="section sectionPersonAssign">
+                        <div class="sectionRow border sticky">
+                          <div class="sectionRow border">
+                            <div class="searchFilter">
+                              <div class="dlists">
+                                <dl class="dlist type9">
+                                  <div class="row">
+                                    <dt>Skill-set</dt>
+                                    <dd>Backend Developer</dd>
+                                  </div>
+                                  <div class="row">
+                                    <dt>투입 기간</dt>
+                                    <dd>26/11~27/02</dd>
+                                  </div>
+                                </dl>
+                              </div>
+                              <div class="row">
+                                <div class="fieldBox lg">
+                                  <div class="inputBox">
+                                    <input type="text" placeholder="이름 또는 사번으로 검색" />
+                                    <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                  </div>
+                                  <div class="sideArea">
+                                    <button type="button" class="button iconOnly buttonSearch">검색</button>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="sectionRow border">
+                            <div class="cmnHeader xs">
+                              <div class="cmnHeaderTitleArea">
+                                <strong class="cmnHeaderTitle sm">다른 방법으로 해소하기</strong>
+                              </div>
+                            </div>
+                            <ul class="cmnButtonList box categoryItemList column2">
+                              <li>
+                                <button type="button" class="cmnButtonListButton">
+                                  <div class="categoryItem personFix case1">
+                                    <strong class="title">채용</strong>
+                                    <span class="text">외부 채용</span>
+                                  </div>
+                                </button>
+                              </li>
+                              <li>
+                                <button type="button" class="cmnButtonListButton">
+                                  <div class="categoryItem personFix case2">
+                                    <strong class="title">교육</strong>
+                                    <span class="text">내부 인력 교육</span>
+                                  </div>
+                                </button>
+                              </li>
+                              <li>
+                                <button type="button" class="cmnButtonListButton">
+                                  <div class="categoryItem personFix case3">
+                                    <strong class="title">구매</strong>
+                                    <span class="text">외주 · 프리랜서</span>
+                                  </div>
+                                </button>
+                              </li>
+                              <li>
+                                <button type="button" class="cmnButtonListButton">
+                                  <div class="categoryItem personFix case4">
+                                    <strong class="title">이동</strong>
+                                    <span class="text">타 프로젝트 · 대기 인력</span>
+                                  </div>
+                              </button>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+
+                        <div class="sectionRow border full">
+                          <!-- case : 검색결과 ============================== -->
+                          <ul class="cmnButtonList box column1 assignSummaryList">
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li><li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                            <li>
+                              <button type="button" class="cmnButtonListButton">
+                                <div class="assignInfoSummary row">
+                                  <div class="row">
+                                    <span class="text person highlight lg">PM 홍길동</span>
+                                  </div>
+                                  <div class="row">
+                                    <span class="text idNum">49897222</span>
+                                    <span class="text role">Backend Developer</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <div class="badgeArea widthAuto">
+                                      <span class="badge tbdDesignation case3">스킬 불일치</span>
+                                      <span class="badge tbdDesignation case4">기간 중복 1건</span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </button>
+                            </li>
+                          </ul>
+                          <!-- //case : 검색결과 ============================== -->
+                        </div>
+                      </div>
+                    </div>
+                    <!-- //modalBody : 본문 -->
+                  </div>
+                </div>
+                <!-- //modal : 검색하기 -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+</html>

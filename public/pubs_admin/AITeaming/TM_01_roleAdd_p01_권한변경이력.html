@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>Admin | AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css"> 
+  <link rel="stylesheet" href="/assets/css/admin/globals_admin.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+  <script src="/assets/js/menuListAdminAITeaming.js"></script><!-- 개발에 반영 금지 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel bodyPanelAdmin">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+
+                <!-- bodyContents -->
+                <div class="bodyContents">
+                  <div class="section">
+                    본문
+                  </div>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+                <!-- modal :  -->
+                <div class="dimmed">
+                  <div class="modal lg">
+                    <div class="cmnHeader modalHeader">
+                      <div class="cmnHeaderTitleArea">
+                        <h1 class="cmnHeaderTitle">권한 변경 이력</h1>
+                      </div>
+                      <div class="cmnHeaderSideArea">
+                        <div class="buttons">
+                          <button type="button" class="button iconOnly buttonClose">팝업 닫기</button>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <!-- modalBody : 본문 -->
+                    <div class="modalBody">
+                      <section class="section">
+                        <div class="tables caseAdmin caseAdminBoard">
+                          <!-- filterArea -->
+                          <div class="filterArea tableHeader">
+                            <div class="filterRow">
+                              <div class="filterMain">
+                                <div class="filterBox">
+                                  <div class="fieldsetItem">
+                                    <label class="title">롤</label>
+                                    <div class="fieldBox">
+                                      <div class="dropdown">
+                                        <button class="dropdownButton">전체</button>
+                                        <!-- root menu -->
+                                        <div class="dropdownMenu">
+                                          <ul class="dropdownMenuInner">
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션1</button>
+                                            </li>
+                                            <li class="menuItem">
+                                              <button class="menuButton">옵션2 옵션2옵션2</button>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="filterSub">
+                                <div class="filterBox">
+                                  <span class="text caption">롤 생성 · 수정 · 삭제, 사용자 추가 · 삭제가 일시 · 처리자와 함께 남습니다.</span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //filterArea -->
+
+                          <div class="tableBody round">
+                            <table class="table">
+                              <colgroup>
+                                <col class="cellNo">
+                                <col class="cellDateTime">
+                                <col class="cellRoleTarget">
+                                <col class="cellRoleStatus">
+                                <col class="cellCaption">
+                                <col class="cellName">
+                              </colgroup>
+                              <thead>
+                                <tr>
+                                  <th>No</th>
+                                  <th>일시</th>
+                                  <th>대상</th>
+                                  <th>구분</th>
+                                  <th>내용</th>
+                                  <th>처리자</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <td>1</td>
+                                  <td>2026.11.13 16:40</td>
+                                  <td class="tal">HR팀</td>
+                                  <td><span class="badge roleStaus case2">롤 생성</span></td>
+                                  <td class="tal"><span class="text caption">사용자 화면 롤 생성 · 부여 방식 수기 · 화면 권한 비움</span></td>
+                                  <td>김수연</td>
+                                </tr>
+                                <tr>
+                                  <td>2</td>
+                                  <td>2026.11.13 16:40</td>
+                                  <td class="tal">개인정보조회 로그 운영</td>
+                                  <td><span class="badge roleStaus case2">롤 생성</span></td>
+                                  <td class="tal"><span class="text caption">사용자 화면 롤 생성 · 부여 방식 수기 · 화면 권한 비움 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span></td>
+                                  <td>김수연</td>
+                                </tr>
+                                <tr>
+                                  <td>3</td>
+                                  <td>2026.11.13 16:40</td>
+                                  <td class="tal">게시판 운영</td>
+                                  <td><span class="badge roleStaus case1">롤 생성</span></td>
+                                  <td class="tal"><span class="text caption">사용자 화면 롤 생성 · 부여 방식 수기 · 화면 권한 비움</span></td>
+                                  <td>김수연</td>
+                                </tr>
+                                <tr>
+                                  <td>3</td>
+                                  <td>2026.11.13 16:40</td>
+                                  <td class="tal">게시판 운영</td>
+                                  <td><span class="badge roleStaus case2">롤 수정</span></td>
+                                  <td class="tal"><span class="text caption">사용자 화면 롤 생성 · 부여 방식 수기 · 화면 권한 비움</span></td>
+                                  <td>김수연</td>
+                                </tr>
+                                <tr>
+                                  <td>3</td>
+                                  <td>2026.11.13 16:40</td>
+                                  <td class="tal">게시판 운영</td>
+                                  <td><span class="badge roleStaus case3">사용자 추가</span></td>
+                                  <td class="tal"><span class="text caption">사용자 화면 롤 생성 · 부여 방식 수기 · 화면 권한 비움</span></td>
+                                  <td>김수연</td>
+                                </tr>
+                                <tr>
+                                  <td>3</td>
+                                  <td>2026.11.13 16:40</td>
+                                  <td class="tal">게시판 운영</td>
+                                  <td><span class="badge roleStaus case4">롤 삭제</span></td>
+                                  <td class="tal"><span class="text caption">사용자 화면 롤 생성 · 부여 방식 수기 · 화면 권한 비움</span></td>
+                                  <td>김수연</td>
+                                </tr>
+                                <tr>
+                                  <td>3</td>
+                                  <td>2026.11.13 16:40</td>
+                                  <td class="tal">게시판 운영</td>
+                                  <td><span class="badge roleStaus case5">사용자 삭제</span></td>
+                                  <td class="tal"><span class="text caption">사용자 화면 롤 생성 · 부여 방식 수기 · 화면 권한 비움</span></td>
+                                  <td>김수연</td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+                      </section>
+                    </div>
+                    <!-- //modalBody : 본문 -->
+                    
+                  </div>
+                </div>
+                <!-- //modal :  -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+
+<script>
+  // onload
+  window.addEventListener('DOMContentLoaded', () => {
+    // Dropdown
+    Dropdown.initAll();
+  });
+</script>
+</html>

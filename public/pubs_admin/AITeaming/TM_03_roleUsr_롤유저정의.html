@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>Admin | AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css"> 
+  <link rel="stylesheet" href="/assets/css/admin/globals_admin.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+  <script src="/assets/js/menuListAdminAITeaming.js"></script><!-- 개발에 반영 금지 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel bodyPanelAdmin bodyPanelGridScroll">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+
+                <!-- breadcrumbArea -->
+                <div class="breadcrumbArea">
+                  <!-- breadcrumb -->
+                  <nav class="breadcrumb" data-breadcrumb="pageBody"></nav>
+                  <!-- //breadcrumb -->
+                </div>
+                <!-- //breadcrumbArea -->
+                
+                <!-- pageHeader -->
+                <div class="cmnHeader pageHeader">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle">롤 유저정의</h2>
+                  </div>
+                </div>
+                <!-- //pageHeader -->
+
+                <!-- bodyContents -->
+                <div class="bodyContents pageAdminCmnGridScroll pageAdminRoleUserDefine">
+                  <div class="section">
+                    <div class="cardGrid gridCondition">
+                      <div class="cardContainer border containerCondition">
+                        <div class="cardContainerHeader">
+                          <!-- filterArea -->
+                          <div class="filterArea column">
+                            <div class="filterRow">
+                              <div class="filterMain">
+                                <div class="filterBox">
+                                  <strong class="title">롤</strong>
+                                  <span class="textCountItem"><span class="count"><em class="num primary">4</em>개</span></span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="filterRow">
+                              <div class="filterMain">
+                                <div class="filterBox">
+                                  <div class="radios typeFilter">
+                                    <span class="itemRadio">
+                                      <label><input type="radio" name="radioButton1" checked>전체</label>
+                                    </span>
+                                    <span class="itemRadio">
+                                      <label><input type="radio" name="radioButton1">시스템 관리자</label>
+                                    </span>
+                                    <span class="itemRadio">
+                                      <label><input type="radio" name="radioButton1">운영자</label>
+                                    </span>
+                                  </div>
+                                </div>
+                                <div class="filterBox">
+                                  <div class="fieldBox">
+                                    <div class="inputBox">
+                                      <input type="text" placeholder="롤 이름 · 코드로 검색">
+                                      <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //filterArea -->
+                        </div>
+                        <div class="cardContainerBody">
+                          <div class="roleAuthorityList">
+                            <div class="listGroup">
+                              <div class="groupHeader">
+                                <div class="titleArea">
+                                  <strong class="listTitle">시스템 관리자</strong>
+                                </div>
+                              </div>
+                              <div class="groupBody">
+                                <button type="button" class="itemButton isActive">
+                                  <div class="contentArea">
+                                    <span class="textMain">시스템 관리자</span>
+                                    <span class="textSub">ADM_SYS</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <span class="text muted">화면 6</span>
+                                  </div>
+                                </button>
+                              </div>
+                            </div>
+                            <div class="listGroup">
+                              <div class="groupHeader">
+                                <div class="titleArea">
+                                  <strong class="listTitle">운영자</strong>
+                                </div>
+                              </div>
+                              <div class="groupBody">
+                                <button type="button" class="itemButton ">
+                                  <div class="contentArea">
+                                    <span class="textMain">게시판 운영</span>
+                                    <span class="textSub">ADM_BOARD</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <span class="text muted">화면 6</span>
+                                  </div>
+                                </button>
+                                <button type="button" class="itemButton ">
+                                  <div class="contentArea">
+                                    <span class="textMain">개인정보조회 로그 운영</span>
+                                    <span class="textSub">ADM_PRIV</span>
+                                  </div>
+                                  <div class="sideArea">
+                                    <span class="text muted">화면 6</span>
+                                  </div>
+                                </button>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="cardContainer border containerResult">
+                        <div class="cardContainerHeader">
+                          <!-- filterArea -->
+                          <div class="filterArea">
+                            <div class="filterRow">
+                              <div class="filterMain">
+                                <div class="filterBox">
+                                  <strong class="title">시스템 관리자</strong>
+                                  <span class="text role">ADM_SYS</span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="filterRow">
+                              <div class="filterMain">
+                                <div class="filterBox">
+                                  <div class="fieldBox">
+                                    <div class="inputBox">
+                                      <input type="text" placeholder="이름 · 사번으로 검색">
+                                      <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="filterBox">
+                                  <span class="text result">2명</span>
+                                </div>
+                              </div>
+                              <div class="filterSub">
+                                <div class="filterBox">
+                                  <div class="buttons">
+                                    <button type="button" class="button outlined assistive iconPre buttonHistory">변경 이력</button>
+                                    <button type="button" class="button outlined primary iconPre buttonPlus">사용자 추가</button>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //filterArea -->
+                        </div>
+                        <div class="cardContainerBody">
+                          <div class="tables caseAdmin caseAdminBoard scrollTarget">
+                            <div class="tableBody round">
+                              <table class="table">
+                                <colgroup>
+                                  <col class="cellNo">
+                                  <col class="cellEmpNum">
+                                  <col class="cellName">
+                                  <col class="cellOrg">
+                                  <col class="cellPosition">
+                                  <col class="cellDate">
+                                  <col class="cellName">
+                                  <col style="width: 200px">
+                                </colgroup>
+                                <thead>
+                                  <tr>
+                                    <th scope="col">No</th>
+                                    <th scope="col">사번</th>
+                                    <th scope="col">이름</th>
+                                    <th scope="col">조직</th>
+                                    <th scope="col">직위/직책</th>
+                                    <th scope="col">처리일</th>
+                                    <th scope="col">처리자</th>
+                                    <th scope="col"></th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td>1</td>
+                                    <td>1031544</td>
+                                    <td>김수연</td>
+                                    <td class="tal">AI SCM팀</td>
+                                    <td>매니저</td>
+                                    <td>2026.11.10</td>
+                                    <td>시스템</td>
+                                    <td><button type="button" class="button outlined danger">삭제</button></td>
+                                  </tr>
+                                  <tr>
+                                    <td>2</td>
+                                    <td>1031544</td>
+                                    <td>김수연</td>
+                                    <td class="tal">AI SCM팀 긴텍스트</td>
+                                    <td>매니저 긴텍스트</td>
+                                    <td>2026.11.10</td>
+                                    <td>시스템</td>
+                                    <td><button type="button" class="button outlined danger">삭제</button></td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+
+<script>
+  const breadcrumbs = [
+    new Breadcrumb('[data-breadcrumb="pageBody"]', {
+      currentMenu: 'roleUserDefine'
+    }),
+  ];
+</script>
+</html>

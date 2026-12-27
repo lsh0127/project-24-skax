@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader lg">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">팝업 : Modal</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents">
+                  본문
+                </div>
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+                <!-- modalLayer : monthPicker -->
+                <div class="modalDatepicker isActive" style="top: 100px; left: 100px">
+                  <div class="cmnHeader modalDatepickerHeader">
+                    <div class="cmnHeaderTitleArea">
+                      <span class="cmnHeaderTitle period">2026년 9월~2027년 2월</span>
+                      <span class="cmnHeaderText2 total">(6개월)</span>
+                    </div>
+                    <div class="cmnHeaderSideArea">
+                      <ul class="remarkList">
+                        <li><span class="remark period case1">계획 기간 </span></li>
+                        <li><span class="remark period case2">연장 기간</span></li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <!-- modalBody : 본문 -->
+                  <div class="modalDatepickerBody">
+                    <section class="section">
+                      <div class="monthPickerList">
+                        <div class="cell">
+                          <span class="year">2026년</span>
+                          <button type="button" class="month"><span>9월</span></button>
+                        </div>
+                        <div class="cell">
+                          <button type="button" class="month"><span>10월</span></button>
+                        </div>
+                        <div class="cell">
+                          <button type="button" class="month proj selected first"><span>11월</span></button>
+                        </div>
+                        <div class="cell">
+                          <button type="button" class="month proj selected"><span>12월</span></button>
+                        </div>
+                        <div class="cell">
+                          <span class="year">2027년</span>
+                          <button type="button" class="month proj selected"><span>1월</span></button>
+                        </div>
+                        <div class="cell">
+                          <button type="button" class="month out selected"><span>2월</span></button>
+                        </div>
+                        <div class="cell">
+                          <button type="button" class="month out selected last"><span>3월</span></button>
+                        </div>
+                        <div class="cell">
+                          <button type="button" class="month"><span>4월</span></button>
+                        </div>
+                        <div class="cell">
+                          <button type="button" class="month"><span>5월</span></button>
+                        </div>
+                        <div class="cell">
+                          <button type="button" class="month"><span>6월</span></button>
+                        </div>
+                        <div class="cell">
+                          <button type="button" class="month"><span>7월</span></button>
+                        </div>
+                        <div class="cell">
+                          <button type="button" class="month"><span>8월</span></button>
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                  <!-- //modalBody : 본문 -->
+
+                  <div class="modalDatepickerFooter">
+                    <div class="buttons">
+                      <button type="button" class="button assistive outlined">취소</button>
+                      <button type="button" class="button primary solid">확인</button>
+                    </div>
+                  </div>
+                </div>
+                <!-- //modalLayer : monthPicker -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+</html>

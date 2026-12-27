@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                본문
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+                <!-- modal :  -->
+                <div class="dimmed">
+                  <div class="modal lg">
+                    <div class="cmnHeader modalHeader">
+                      <div class="cmnHeaderTitleArea">
+                        <h1 class="cmnHeaderTitle">스킬셋별 수요 공급 상세</h1>
+                        <div class="itemGroupA">
+                          <div class="item">
+                            <div class="itemDepth skill3">
+                              <span class="item">Software Development</span>
+                              <span class="item">ERP-T&C</span>
+                              <span class="item">ERP-FCM, Front-end Development</span>
+                            </div>
+                          </div>
+                          <div class="item">
+                            <span class="cmnText Standard">26년 4월 5주차 기준</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="cmnHeaderSideArea">
+                        <div class="buttons">
+                          <button type="button" class="button outlined md assistive iconPre buttonDownload">엑셀 다운로드</button>
+                          <button type="button" class="button iconOnly buttonClose">팝업 닫기</button>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <!-- modalBody : 본문 -->
+                    <div class="modalBody">
+                      <section class="section">
+                        <div class="tables">
+                          <table class="table basic border">
+                            <colgroup>
+                              <col style="width: 80px">
+                              <col style="width: 300px;">
+                              <col style="width: 80px">
+                              <col style="width: 80px">
+                              <col style="width: auto">
+                              <col style="width: 160px;">
+                              <col style="width: 80px">
+                              <col style="width: 80px">
+                            </colgroup>
+                            <thead>
+                              <tr>
+                                <th scope="col">미확보/확보</th>
+                                <th scope="col">프로젝트 명</th>
+                                <th scope="col">유형</th>
+                                <th scope="col">AI</th>
+                                <th scope="col">매출귀속조직</th>
+                                <th scope="col">기간</th>
+                                <th scope="col">레벨</th>
+                                <th scope="col" class="borderRight">필요</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td rowspan="3">미확보</td>
+                                <td rowspan="3">삼성전자 스마트홈 솔루션 개발</td>
+                                <td rowspan="3">SI-AD</td>
+                                <td rowspan="3"><span class="badge etc aiRecommend">AI</span></td>
+                                <td rowspan="3">NOVA PMO팀</td>
+                                <td>26.05.30~28.05.30</td>
+                                <td>1</td>
+                                <td>3MM</td>
+                              </tr>
+                              <tr>
+                                <td>26.05.30~28.05.30</td>
+                                <td>3</td>
+                                <td>3MM</td>
+                              </tr>
+                              <tr>
+                                <td>26.05.30~28.05.30</td>
+                                <td>4</td>
+                                <td>3MM</td>
+                              </tr>
+                              <tr>
+                                <td rowspan="3">미확보</td>
+                                <td rowspan="3">LG화학 친환경 소재 연구 개발</td>
+                                <td rowspan="3">SI-AD</td>
+                                <td rowspan="3"><span class="badge etc aiRecommend">AI</span></td>
+                                <td rowspan="3">NOVA 개발1팀</td>
+                                <td>26.05.30~28.05.30</td>
+                                <td>1</td>
+                                <td>3MM</td>
+                              </tr>
+                              <tr>
+                                <td>26.05.30~28.05.30</td>
+                                <td>3</td>
+                                <td>3MM</td>
+                              </tr>
+                              <tr>
+                                <td>26.05.30~28.05.30</td>
+                                <td>4</td>
+                                <td>3MM</td>
+                              </tr>
+                              <tr>
+                                <td rowspan="3">확보</td>
+                                <td rowspan="3">KB은행 OOO Agent 구축 제안</td>
+                                <td rowspan="3">SI-AD</td>
+                                <td rowspan="3">-</td>
+                                <td rowspan="3">NOVA 개발2팀</td>
+                                <td>26.05.30~28.05.30</td>
+                                <td>1</td>
+                                <td>3MM</td>
+                              </tr>
+                              <tr>
+                                <td>26.05.30~28.05.30</td>
+                                <td>3</td>
+                                <td>3MM</td>
+                              </tr>
+                              <tr>
+                                <td>26.05.30~28.05.30</td>
+                                <td>4</td>
+                                <td>3MM</td>
+                              </tr>
+                            </tbody>
+                            <tfoot class="tFootType1">
+                              <tr>
+                                <td colspan="8" class="tar">
+                                  <span class="textTotalInfor">총<strong class="fontPrimary">12MM</strong><strong>공급 부족</strong></span>
+                                </td>
+                              </tr>
+                            </tfoot>
+                          </table>
+                        </div>
+                      </section>
+                    </div>
+                    <!-- //modalBody : 본문 -->
+
+                  </div>
+                </div>
+                <!-- //modal :  -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+</html>

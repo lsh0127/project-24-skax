@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+
+<body>
+  <div class="viewportFill" style="display: none;">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader xl">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">리소스 관리</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyMainResource">
+                  <section class="section">
+                    
+                  </section>
+                </div>
+                <!-- //bodyContents -->
+
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+
+  <!-- tooltip -->
+  <div class="gantt-tooltip type-action pos-absolute open gridAction" style="left: 100px; top: 10px;">
+    <button type="button" class="button outlined md round primary iconPre addPerson">인력 지정</button>
+  </div>
+  <!-- //tooltip -->
+
+  <!-- tooltip -->
+  <div class="gantt-tooltip type-action pos-absolute open gridAction" style="left: 200px; top: 10px;">
+    <button type="button" class="button outlined md round danger iconPre deletePeriod">기간 삭제</button>
+  </div>
+  <!-- //tooltip -->
+
+
+
+
+
+  <!-- 수정 : 20261201 / v2.0 -->
+  <!-- popover -->
+  <div class="gantt-popover open person-sched-card" style="left: 10px; top: 400px;"><!-- 수정 : 20261201 / v2.0 -->
+    <div class="gantt-popover-header"><!-- 수정 : 20261201 / v2.0 -->
+      <div class="gantt-popover-title-area"><!-- 수정 : 20261201 / v2.0 -->
+        <strong class="gantt-popover-title">정하윤</strong><!-- 수정 : 20261201 / v2.0 -->
+        <dl class="dl-list">
+          <div class="dl-list-col">
+            <dt>프로젝트</dt>
+            <dd>1건</dd>
+          </div>
+          <div class="dl-list-col">
+            <dt>합계</dt>
+            <dd>4.4 M/M</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+    <div class="gantt-popover-body"><!-- 수정 : 20261201 / v2.0 -->
+      <div class="gt-infor-list gantt-psc">
+        <div class="gt-infor-list-row">
+          <span class="badge versionHistory case7">지원</span>
+          <span class="psc-p">SKI AI CoE 지원 및 데이터 플랫폼 고도화</span>
+          <span class="psc-d">26/10 ~ 27/02</span>
+          <span class="psc-m">-</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="badge versionHistory case7">지원</span>
+          <span class="psc-p">프로젝트 11</span>
+          <span class="psc-d">26/10 ~ 27/02</span>
+          <span class="psc-m">4.4 M/M</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="badge versionHistory case7">지원</span>
+          <span class="psc-p">프로젝트 11</span>
+          <span class="psc-d">26/10 ~ 27/02</span>
+          <span class="psc-m">4.4 M/M</span>
+        </div>
+      </div>
+    </div>
+    <div class="gantt-popover-footer"><!-- 수정 : 20261201 / v2.0 -->
+      <div class="buttons">
+        <button type="button" class="button outlined assistive">닫기</button>
+        <button type="button" class="button solid primary">인력별 보기에서 보기</button>
+      </div>
+    </div>
+  </div>
+  <!-- //popover -->
+  <!-- //수정 : 20261201 / 수정v2.0 -->
+
+  <!-- tooltip -->
+  <div class="gantt-tooltip type-detail pos-fixed open person-sched-card" style="left: 10px; top: 100px;">
+    <div class="gantt-tooltip-header">
+      <div class="gantt-th-title-area">
+        <strong class="title">정하윤</strong>
+      </div>
+      <div class="gantt-th-side-area">
+        <dl class="dl-list">
+          <div class="dl-list-col">
+            <dt>프로젝트</dt>
+            <dd>1건</dd>
+          </div>
+          <div class="dl-list-col">
+            <dt>합계</dt>
+            <dd>4.4 M/M</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+    <div class="gantt-tooltip-body">
+      <div class="gt-infor-list gantt-psc">
+        <div class="gt-infor-list-row">
+          <span class="badge versionHistory case7">지원</span>
+          <span class="psc-p">가용 인력</span>
+          <span class="psc-d">26/10 ~ 27/02</span>
+          <span class="psc-m">-</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="badge versionHistory case7">지원</span>
+          <span class="psc-p">프로젝트 11</span>
+          <span class="psc-d">26/10 ~ 27/02</span>
+          <span class="psc-m">4.4 M/M</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="badge versionHistory case7">지원</span>
+          <span class="psc-p">프로젝트 11</span>
+          <span class="psc-d">26/10 ~ 27/02</span>
+          <span class="psc-m">4.4 M/M</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- //tooltip -->
+
+  <!-- tooltip -->
+  <div class="gantt-tooltip type-detail pos-fixed open project-infor-card" id="projTooltip" style="left: 300px; top: 100px;">
+    <div class="gantt-tooltip-header">
+      <div class="gantt-th-title-area">
+        <strong class="title">프로젝트 3</strong>
+      </div>
+      <div class="gantt-th-side-area">
+        <span class="badge projectDetail case1">확보</span>
+        <span class="code">PRJ-2603</span>
+        <button type="button" class="button transparent iconOnly tooltip-close">삭제</button>
+      </div>
+    </div>
+    <div class="gantt-tooltip-body">
+      <div class="gt-infor-list gantt-pic">
+        <div class="gt-infor-list-row">
+          <span class="tt-label">프로젝트 기간</span>
+          <span class="tt-value">2026.11.01 ~ 2027.02.28</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="tt-label">매출귀속조직</span>
+          <span class="tt-value">제조서비스2본부<br>제조MIS AX서비스1팀</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="tt-label">사업규모</span>
+          <span class="tt-value">15억원</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="tt-label">프로젝트유형</span>
+          <span class="tt-value">사내-전사IT 운영</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="tt-label">투입인원수(총원/MM)</span>
+          <span class="tt-value">3명 / 7.8 M/M</span>
+        </div>
+
+        <div class="gt-infor-list-row">
+          <span class="tt-label">투입인원수(총원/MM)</span>
+          <span class="tt-value">긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- //tooltip -->
+
+  <!-- tooltip -->
+  <div class="gantt-tooltip type-detail pos-absolute open gantt-help-pop" id="ganttHelpPop" style="left: 600px; top: 100px;">
+    <div class="gantt-tooltip-header">
+      <div class="gantt-th-title-area">
+        <strong class="title">데이터 출처 뱃지</strong>
+      </div>
+      <div class="gantt-th-side-area">
+        <span class="text">프로젝트명 옆 뱃지는 그 프로젝트의 <b>사업 규모 · 필요 인력 · M/M</b> 수치를 어디서 가져온 값인지 나타냅니다.</span>
+      </div>
+    </div>
+    <div class="gantt-tooltip-body">
+      <div class="gt-infor-list gantt-hp">
+        <div class="gt-infor-list-row">
+          <span class="badge dataSource case1">수행중</span>
+          <span class="def">수행 중인 프로젝트의 실적 데이터</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="badge dataSource case2">계약 CP</span>
+          <span class="def">계약 단계 CP 자료의 수치</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="badge dataSource case3">입찰 CP</span>
+          <span class="def">입찰 단계 CP 자료의 수치</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="badge dataSource case4">AI 추정</span>
+          <span class="def">CP 자료가 아직 없어 AI가 추정한 값</span>
+        </div>
+        <div class="gt-infor-list-row">
+          <span class="badge dataSource case4">AI 추정</span>
+          <span class="def">긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트 긴텍스트</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- //tooltip -->
+</body>
+</html>

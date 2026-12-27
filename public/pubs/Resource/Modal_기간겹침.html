@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                본문
+                <div style="height: 2000px;"></div>
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+                <!-- ==============================
+                  #Modal 
+                    - .stack 내부 하단에 위치
+                    - modal open 시 배경 dimmed 처리됨
+                    - dimmed 영역은 화면 전체가 아니라, 본문 영역 (.stack) 에만 처리됨
+                    - modal size : xs, sm, md, lg, xl
+                    - aler size : xs (480px)
+                ============================== -->
+
+                <!-- modal : alert -->
+                <div class="dimmed">
+                  <div class="modal sm hgtSm2">
+                    <div class="cmnHeader modalHeader">
+                      <div class="cmnHeaderTitleArea">
+                        <h1 class="cmnHeaderTitle">백승우 · 확인 필요 항목 3건</h1>
+                        <div class="itemGroupA">
+                          <span class="item"><strong>프로젝트 335</strong></span>
+                          <span class="item">투입 기간 <strong>26/11~27/02</strong></span>
+                        </div>
+                      </div>
+                      <div class="cmnHeaderSideArea">
+                        <div class="buttons">
+                          <button type="button" class="button iconOnly buttonClose">팝업 닫기</button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- modalBody : 본문 -->
+                    <div class="modalBody">
+                      <div class="section sectionProjectOverlap">
+                        <div class="sectionRow border">
+                          <div class="ScheduleNotice overlap">
+                            <div class="cmnHeader">
+                              <div class="cmnHeaderTitleArea">
+                                <h2 class="cmnHeaderTitle">기간 겹침</h2>
+                                <span class="textCountItem"><span class="count"><em class="num primary">4</em>건</span></span><!-- 수정 20261106 / -->
+                              </div>
+                            </div>
+                            <div class="innerBody">
+                              <ul class="scheduleList">
+                                <li class="overlap">
+                                  <div class="assignInfoSummary row">
+                                    <div class="row">
+                                      <span class="text project highlight">프로젝트 4</span>
+                                    </div>
+                                    <div class="sideArea">
+                                      <div class="row">
+                                        <span class="text period">27/01~27/04</span>
+                                        <span class="text mm"><strong class="danger">1.5</strong><span class="unit">MM</span></span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </li>
+                                <li class="overlap">
+                                  <div class="assignInfoSummary row">
+                                    <div class="row">
+                                      <span class="text project highlight">프로젝트 4</span>
+                                    </div>
+                                    <div class="sideArea">
+                                      <div class="row">
+                                        <span class="text period">27/01~27/04</span>
+                                        <span class="text mm"><strong class="danger">1.5</strong><span class="unit">MM</span></span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </li>
+                              </ul>
+                            </div>
+                            <div class="innerFooter">
+                              <ul class="cmnEventList step1 typeBasic">
+                                <li>
+                                  <label class="cmnEventListCardLabel">
+                                    <input type="radio" class="cmnEventListCardInput">
+                                    <span class="cmnEventListCardLabelTitle">겸임</span>
+                                    <span class="cmnEventListCardLabelText">기존 투입을 유지하고 추가로 배정됩니다.</span>
+                                  </label>
+                                </li>
+                                <li>
+                                  <label class="cmnEventListCardLabel">
+                                    <input type="radio" class="cmnEventListCardInput">
+                                    <span class="cmnEventListCardLabelTitle">이동</span>
+                                    <span class="cmnEventListCardLabelText">겹치는 기간을 기존 프로젝트에서 이동하여 TBD로 남깁니다.</span>
+                                  </label>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="sectionRow border">
+                          <div class="ScheduleNotice overlap">
+                            <div class="cmnHeader">
+                              <div class="cmnHeaderTitleArea">
+                                <h2 class="cmnHeaderTitle">프로젝트 기간 초과</h2>
+                                <span class="textCountItem"><span class="count"><em class="num danger">4</em>개월</span></span><!-- 수정 20261106 / -->
+                              </div>
+                            </div>
+                            <div class="innerBody">
+                              <ul class="scheduleList">
+                                <li class="overlap">
+                                  <div class="assignInfoSummary row">
+                                    <div class="row">
+                                      <span class="text period highlight">27/04~27/07</span>
+                                    </div>
+                                    <div class="sideArea">
+                                      <div class="row">
+                                        <span class="text notify">계획 기간<strong>27/02~27/02</strong>밖이라 간트에 기간 초과로 표시됩니다.</span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="sectionRow border">
+                          <div class="ScheduleNotice overlap">
+                            <div class="cmnHeader">
+                              <div class="cmnHeaderTitleArea">
+                                <h2 class="cmnHeaderTitle">매출귀속조직 불일치</h2>
+                              </div>
+                            </div>
+                            <div class="innerBody">
+                              <ul class="scheduleList">
+                                <li class="overlap">
+                                  <div class="assignInfoSummary row">
+                                    <div class="row">
+                                      <div class="itemGroupB">
+                                        <span class="item">
+                                          <strong class="mainText">팀1</strong>
+                                          <span class="subText">매출조직</span>
+                                        </span>
+                                        <span class="item">
+                                          <strong class="mainText">팀3</strong>
+                                          <span class="subText">매출귀속조직</span>
+                                        </span>
+                                      </div>
+                                    </div>
+                                    <div class="sideArea">
+                                      <div class="row">
+                                        <span class="text notify"><strong>두 조직의 BR/UR이 함께 바뀝니다.</strong></span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- //modalBody : 본문 -->
+
+                    <div class="modalFooter">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined xl">취소</button>
+                        <button type="button" class="button primary solid xl">투입</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- //modal : alert -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+</html>

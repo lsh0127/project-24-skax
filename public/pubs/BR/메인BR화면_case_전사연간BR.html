@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader lg">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">Billable Rate</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyMainBr">
+                  <div class="tabs">
+                    <div class="tabContent isActive">
+                      <div class="cards wrapper">
+                        <!-- section : 전사 연간 BR -->
+                        
+                        <strong class="tempGuideTitle">하위 조직이 5개 이상일 경우</strong>
+
+                        <!-- case : 하위조직이 있는 경우 ============================== -->
+                        <div class="cardContainer bg bgPrimary border containerOrgWhole"><!-- 수정 : 20261202 / v1.9 -->
+                          <div class="brStatusWrap year">
+                            <div class="col mainStatus">
+                              <div class="cardInfor typeBrData column2">
+                                <div class="itemHeader">
+                                  <div class="titleArea">
+                                    <strong class="title header">연간 BR</strong>
+                                  </div>
+                                </div>
+                                <div class="itemBody">
+                                  <div class="dataArea">
+                                    <dl class="dlist">
+                                      <div class="row">
+                                        <dt>계획비</dt>
+                                        <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                      </div>
+                                      <div class="row">
+                                        <dt>전년비</dt>
+                                        <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                      </div>
+                                      <div class="row">
+                                        <dt>전월비</dt>
+                                        <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                      </div>
+                                    </dl>
+                                  </div>
+                                  <div class="totalArea">
+                                    <dl class="dlist">
+                                      <div class="row total">
+                                        <dt class="blind">토탈</dt>
+                                        <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                      </div>
+                                    </dl>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="col childStatus">
+                              <div class="cmnHeader">
+                                <div class="cmnHeaderTitleArea">
+                                  <strong class="cmnHeaderTitle">하위부문</strong>
+                                </div>
+                                <!-- 수정 : 20261202 / v1.9 -->
+                                <!--
+                                <div class="cmnHeaderSideArea">
+                                  <span class="cmnHeaderTextNotify textSuf star">Ackerton Partners와 CAIO는 전사에 포함되지 않습니다.</span><!-- 수정 : 20261015 / 추가 --
+                                </div>
+                                -->
+                              </div>
+                              <div class="childStatusBody">
+                                <ul class="brStatusList step4">
+                                  <li class="brStatusListLi"><!-- 수정 : 20261202 / v1.9 -->
+                                    <div class="cardInfor typeBrData column2 border shadow">
+                                      <div class="itemHeader">
+                                        <div class="titleArea">
+                                          <button type="button" class="buttonLink">제조서비스</button>
+                                        </div>
+                                      </div>
+                                      <div class="itemBody">
+                                        <div class="dataArea">
+                                          <dl class="dlist">
+                                            <div class="row">
+                                              <dt>계획비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전년비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전월비</dt>
+                                              <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                        <div class="totalArea">
+                                          <dl class="dlist">
+                                            <div class="row total">
+                                              <dt class="blind">토탈</dt>
+                                              <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li class="brStatusListLi"><!-- 수정 : 20261202 / v1.9 -->
+                                    <div class="cardInfor typeBrData column2 border shadow">
+                                      <div class="itemHeader">
+                                        <div class="titleArea">
+                                          <button type="button" class="buttonLink">Enterprise서비스 </button>
+                                        </div>
+                                      </div>
+                                      <div class="itemBody">
+                                        <div class="dataArea">
+                                          <dl class="dlist">
+                                            <div class="row">
+                                              <dt>전월비</dt>
+                                              <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                        <div class="totalArea">
+                                          <dl class="dlist">
+                                            <div class="row total">
+                                              <dt class="blind">토탈</dt>
+                                              <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li class="brStatusListLi"><!-- 수정 : 20261202 / v1.9 -->
+                                    <div class="cardInfor typeBrData column2 border shadow">
+                                      <div class="itemHeader">
+                                        <div class="titleArea">
+                                          <button type="button" class="buttonLink">제조서비스</button>
+                                        </div>
+                                      </div>
+                                      <div class="itemBody">
+                                        <div class="dataArea">
+                                          <dl class="dlist">
+                                            <div class="row">
+                                              <dt>계획비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전년비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전월비</dt>
+                                              <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                        <div class="totalArea">
+                                          <dl class="dlist">
+                                            <div class="row total">
+                                              <dt class="blind">토탈</dt>
+                                              <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li class="brStatusListLi"><!-- 수정 : 20261202 / v1.9 -->
+                                    <div class="cardInfor typeBrData column2 border shadow">
+                                      <div class="itemHeader">
+                                        <div class="titleArea">
+                                          <button type="button" class="buttonLink">제조서비스</button>
+                                        </div>
+                                      </div>
+                                      <div class="itemBody">
+                                        <div class="dataArea">
+                                          <dl class="dlist">
+                                            <div class="row">
+                                              <dt>계획비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전년비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전월비</dt>
+                                              <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                        <div class="totalArea">
+                                          <dl class="dlist">
+                                            <div class="row total">
+                                              <dt class="blind">토탈</dt>
+                                              <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li class="brStatusListLi"><!-- 수정 : 20261202 / v1.9 -->
+                                    <div class="cardInfor typeBrData column2 border shadow">
+                                      <div class="itemHeader">
+                                        <div class="titleArea">
+                                          <button type="button" class="buttonLink">제조서비스</button>
+                                        </div>
+                                      </div>
+                                      <div class="itemBody">
+                                        <div class="dataArea">
+                                          <dl class="dlist">
+                                            <div class="row">
+                                              <dt>계획비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전년비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전월비</dt>
+                                              <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                        <div class="totalArea">
+                                          <dl class="dlist">
+                                            <div class="row total">
+                                              <dt class="blind">토탈</dt>
+                                              <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li class="brStatusListLi"><!-- 수정 : 20261202 / v1.9 -->
+                                    <div class="cardInfor typeBrData column2 border shadow">
+                                      <div class="itemHeader">
+                                        <div class="titleArea">
+                                          <button type="button" class="buttonLink">제조서비스</button>
+                                        </div>
+                                      </div>
+                                      <div class="itemBody">
+                                        <div class="dataArea">
+                                          <dl class="dlist">
+                                            <div class="row">
+                                              <dt>계획비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전년비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전월비</dt>
+                                              <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                        <div class="totalArea">
+                                          <dl class="dlist">
+                                            <div class="row total">
+                                              <dt class="blind">토탈</dt>
+                                              <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li class="brStatusListLi"><!-- 수정 : 20261202 / v1.9 -->
+                                    <div class="cardInfor typeBrData column2 border shadow">
+                                      <div class="itemHeader">
+                                        <div class="titleArea">
+                                          <button type="button" class="buttonLink">Enterprise서비스 </button>
+                                        </div>
+                                      </div>
+                                      <div class="itemBody">
+                                        <div class="dataArea">
+                                          <dl class="dlist">
+                                            <div class="row">
+                                              <dt>전월비</dt>
+                                              <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                        <div class="totalArea">
+                                          <dl class="dlist">
+                                            <div class="row total">
+                                              <dt class="blind">토탈</dt>
+                                              <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li class="brStatusListLi"><!-- 수정 : 20261202 / v1.9 -->
+                                    <div class="cardInfor typeBrData column2 border shadow">
+                                      <div class="itemHeader">
+                                        <div class="titleArea">
+                                          <button type="button" class="buttonLink">제조서비스</button>
+                                        </div>
+                                      </div>
+                                      <div class="itemBody">
+                                        <div class="dataArea">
+                                          <dl class="dlist">
+                                            <div class="row">
+                                              <dt>계획비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전년비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전월비</dt>
+                                              <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                        <div class="totalArea">
+                                          <dl class="dlist">
+                                            <div class="row total">
+                                              <dt class="blind">토탈</dt>
+                                              <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li class="brStatusListLi"><!-- 수정 : 20261202 / v1.9 -->
+                                    <div class="cardInfor typeBrData column2 border shadow">
+                                      <div class="itemHeader">
+                                        <div class="titleArea">
+                                          <button type="button" class="buttonLink">제조서비스</button>
+                                        </div>
+                                      </div>
+                                      <div class="itemBody">
+                                        <div class="dataArea">
+                                          <dl class="dlist">
+                                            <div class="row">
+                                              <dt>계획비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전년비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전월비</dt>
+                                              <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                        <div class="totalArea">
+                                          <dl class="dlist">
+                                            <div class="row total">
+                                              <dt class="blind">토탈</dt>
+                                              <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                  <li class="brStatusListLi"><!-- 수정 : 20261202 / v1.9 -->
+                                    <div class="cardInfor typeBrData column2 border shadow">
+                                      <div class="itemHeader">
+                                        <div class="titleArea">
+                                          <button type="button" class="buttonLink">제조서비스</button>
+                                        </div>
+                                      </div>
+                                      <div class="itemBody">
+                                        <div class="dataArea">
+                                          <dl class="dlist">
+                                            <div class="row">
+                                              <dt>계획비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전년비</dt>
+                                              <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                            </div>
+                                            <div class="row">
+                                              <dt>전월비</dt>
+                                              <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                        <div class="totalArea">
+                                          <dl class="dlist">
+                                            <div class="row total">
+                                              <dt class="blind">토탈</dt>
+                                              <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                            </div>
+                                          </dl>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- //case : 하위조직이 있는 경우 ============================== -->
+
+                        <strong class="tempGuideTitle">하위 조직이 없는경우 경우</strong>
+
+                        <!-- case : 하위조직이 없는 경우 ============================== -->
+                        <div class="cardContainer bg bgPrimary border containerOrgWhole"><!-- 수정 : 20261202 / v1.9 -->
+                          <div class="cardInfor typeBrData row">
+                            <div class="itemHeader">
+                              <div class="titleArea">
+                                <strong class="title header">전사 연간 BR</strong>
+                              </div>
+                            </div>
+                            <div class="itemBody">
+                              <div class="dataArea">
+                                <dl class="dlist">
+                                  <div class="row">
+                                    <dt>계획비</dt>
+                                    <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                  </div>
+                                  <div class="row">
+                                    <dt>전년비</dt>
+                                    <dd><span class="rateIndex isUp">0.2%</span></dd>
+                                  </div>
+                                  <div class="row">
+                                    <dt>전월비</dt>
+                                    <dd><span class="rateIndex isDown">0.2%</span></dd>
+                                  </div>
+                                </dl>
+                              </div>
+                              <div class="totalArea">
+                                <dl class="dlist">
+                                  <div class="row total">
+                                    <dt class="blind">토탈</dt>
+                                    <dd><span class="val"><strong>80.3</strong>%</span></dd>
+                                  </div>
+                                </dl>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <!-- //case : 하위조직이 없는 경우 ============================== -->
+                        
+                        <!-- //section : 전사 연간 BR -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+
+      <!-- panel : panelRight -->
+      <!-- ==============================
+        #상태
+          - open  : .panel.isOpen
+          - close : .panel.isCollapsed
+      ============================== -->
+      <div class="panel panelRight panelAiChat typeBr isCollapsed" id="panelAiChat">
+        <!-- panelHandleArea-->
+        <div class="panelHandleArea">
+          <div class="panelToggleButtonArea">
+            <div class="buttons top">
+              <button type="button" class="button iconOnly buttonAichatOpen" data-panel-target="panelAiChat" data-panel-action="open">AI Chat 열기</button>
+            </div>
+          </div>
+          <div class="resizeHandle"></div>
+        </div>
+        <!-- //panelHandleArea-->
+
+        <div class="panelContainer">
+          <div class="cmnHeader panelHeader border">
+            <div class="cmnHeaderSideArea">
+              <div class="buttons">
+                <button type="button" class="button iconOnly buttonPanelClose" data-panel-target="panelAiChat" data-panel-action="close">AI Chat 닫기</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- panelBody -->
+          <div class="panelBody">
+            <!-- panel 본문 -->
+            <div class="innerBody">
+              본문
+            </div>
+            <!-- //panel 본문 -->
+          </div>
+          <!-- //panelBody -->
+        </div>
+      </div>
+      <!-- //panel : panelRight -->
+    </div>
+  </div>
+</body>
+
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const panelManager = new PanelManager();
+  panelManager.create(
+    '#panelAiChat', {
+      defaultWidth: 616,
+      minWidth: 512,
+      maxWidth: 800,
+      contentMinWidth: 1008,
+      storageKey: 'aiChat',
+      persistWidth: true,
+      restoreWidth: true,
+      autoFit: {
+        enabled: false,
+        applyConstraints: false,
+      },
+    }
+  );
+  
+  window.app = window.app || {};
+  window.app.panelManager = panelManager;
+});
+</script>
+</html>

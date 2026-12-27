@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                본문
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+                <!-- modal : 검색하기 -->
+                <div class="dimmed">
+                  <div class="modal sm">
+                    <div class="cmnHeader modalHeader">
+                      <div class="cmnHeaderTitleArea">
+                        <h1 class="cmnHeaderTitle" id="candTitle">김은서 · 프로젝트 1</h1>
+                      </div>
+                      <div class="cmnHeaderSideArea">
+                        <div class="buttons">
+                          <button type="button" class="button iconOnly buttonClose">팝업 닫기</button>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <!-- modalBody : 본문 -->
+                    <div class="modalBody">
+                      <div class="section sectionPersonAssign">
+                        <div class="sectionRow border">
+                          <div class="fieldsets">
+                            <dl class="fieldset type1 lg">
+                              <div class="col flex1">
+                                <dt><label>투입 기간</label></dt>
+                                <dd>
+                                  <div class="fieldBox">
+                                    <div class="inputBox">
+                                      <input type="text" placeholder="시작 날짜">
+                                      <button type="button" class="button iconOnly buttonCalendar">Datepicker</button>
+                                    </div>
+                                    <div class="inputBox">
+                                      <input type="text" placeholder="종료 날짜">
+                                      <button type="button" class="button iconOnly buttonCalendar">Datepicker</button>
+                                    </div>
+                                  </div>
+                                </dd>
+                              </div>
+                              <div class="col flex1">
+                                <dt><label>총 MM</label></dt>
+                                <dd>
+                                  <div class="fieldBox">
+                                    <div class="inputBox">
+                                      <input type="text" placeholder="Action Item 상세 내용을 입력해주세요." value="2.0" />
+                                    </div>
+                                  </div>
+                                  <button type="button" class="button solid primary lg">균등 배분</button>
+                                </dd>
+                              </div>
+                            </dl>
+                          </div>
+                        </div>
+                        <div class="sectionRow border">
+                          <div class="cmnHeader xs">
+                            <div class="cmnHeaderTitleArea">
+                              <strong class="cmnHeaderTitle bar sm"><span class="item">월별 M/M</span><span class="item">합계 N M/M</span></strong><!-- 수정 : 20261201 / v2.0 -->
+                            </div>
+                            <div class="cmnHeaderSideArea">
+                              <ul class="remarkList">
+                                <!-- <li><span class="remark assignOver case1">필요 M/M 초과</span></li> --><!-- 수정 : 20261201 / v2.0 -->
+                                <li><span class="remark assignOver case2">월 투입 1.0 초과</span></li>
+                              </ul>
+                            </div>
+                          </div>
+                          <div class="tables">
+                            <table class="table data tdAlignTop"><!-- 수정 : 20261026 / 클래스 --><!-- 수정 : 20261106 / 클래스 추가 -->
+                              <thead>
+                                <tr>
+                                  <th><span class="colInner">26/09</span></th>
+                                  <th><span class="colInner">26/09</span></th>
+                                  <th><span class="colInner">26/09</span></th>
+                                  <th><span class="colInner">26/09</span></th>
+                                  <th><span class="colInner">26/09</span></th>
+                                  <th><span class="colInner">26/09</span></th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <td>
+                                    <span class="colInner">
+                                      <div class="invalidBox assignOver">
+                                        <input type="text">
+                                      </div>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <!-- 수정 : 20261026 -->
+                                      <div class="invalidBox assignOver">
+                                        <input type="text">
+                                        <div class="itemGroupA">
+                                          <!--<span class="item"><span class="remark assignOver case1">0.5</span></span>--><!-- 수정 : 20261201 / v2.0 -->
+                                          <span class="item"><span class="remark assignOver case2">0.5</span></span>
+                                        </div>
+                                      </div>
+                                      <!-- //수정 : 20261026 -->
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <div class="invalidBox assignOver">
+                                        <input type="text">
+                                        <div class="itemGroupA">
+                                          <span class="item"><span class="remark assignOver case2">0.5</span></span>
+                                        </div>
+                                      </div>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <div class="invalidBox assignOver">
+                                        <input type="text">
+                                      </div>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <div class="invalidBox assignOver">
+                                        <input type="text">
+                                      </div>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <div class="invalidBox assignOver">
+                                        <input type="text">
+                                      </div>
+                                    </span>
+                                  </td>
+                                </tr>
+                              </tbody>
+                              <thead>
+                                <tr>
+                                  <th><span class="colInner">26/09</span></th>
+                                  <th><span class="colInner">26/09</span></th>
+                                  <th><span class="colInner">-</span></th>
+                                  <th><span class="colInner">-</span></th>
+                                  <th><span class="colInner">-</span></th>
+                                  <th><span class="colInner">-</span></th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <td>
+                                    <span class="colInner">
+                                      <div class="invalidBox assignOver">
+                                        <input type="text">
+                                        <div class="itemGroupA">
+                                          <span class="item"><span class="remark assignOver case2">0.5</span></span>
+                                        </div>
+                                      </div>
+                                    </span>
+                                  </td>
+                                  <td>
+                                    <span class="colInner">
+                                      <div class="invalidBox assignOver">
+                                        <input type="text">
+                                      </div>
+                                    </span>
+                                  </td>
+                                  <td><span class="colInner"><div class="invalidBox assignOver isEmpty">-</div></span></td>
+                                  <td><span class="colInner"><div class="invalidBox assignOver isEmpty">-</div></span></td>
+                                  <td><span class="colInner"><div class="invalidBox assignOver isEmpty">-</div></span></td>
+                                  <td><span class="colInner"><div class="invalidBox assignOver isEmpty">-</div></span></td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- //modalBody : 본문 -->
+
+                    <div class="modalFooter">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined xl">취소</button>
+                        <button type="button" class="button primary solid xl">적용</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- //modal : 검색하기 -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+</html>

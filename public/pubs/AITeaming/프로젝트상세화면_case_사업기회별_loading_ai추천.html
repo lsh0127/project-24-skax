@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                <div class="cmnHeader xl">
+                  <div class="cmnHeaderTitleArea">
+                    <h2 class="cmnHeaderTitle lg">프로젝트 정보</h2>
+                  </div>
+                </div>
+
+                <!-- bodyContents -->
+                <div class="bodyContents bodyProjectDetail">
+                  <section class="section flex1">
+                    <div class="cards wrapper flex1">
+                      <div class="cardContainerWrapper">
+                        <div class="cmnHeader">
+                          <div class="cmnHeaderTitleArea">
+                            <strong class="cmnHeaderTitle">담당 팀원</strong>
+                          </div>
+                          <div class="cmnHeaderSideArea">
+                            <div class="buttons">
+                              <button type="button" class="button outlined assistive md iconPre buttonUpload">PROMIS 보내기</button>
+                              <button type="button" class="button outlined assistive md iconPre buttonDownload">엑셀 다운로드</button>
+                              <button type="button" class="button outlined primary md iconPre buttonAiSet">AI 추천 조건 설정</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="cardContainer border borderPrimary flex1">
+                          <div class="cmnHeader">
+                            <div class="cmnHeaderTitleArea">
+                              <div class="buttons sm">
+                                <button type="button" class="button filter sm isActive">전체</button>
+                                <button type="button" class="button filter sm">미배정</button>
+                              </div>
+                              <div class="radios">
+                                <label class="chckboxSwitch">
+                                  <span class="labelText">Skill-set 펼치기</span>
+                                  <input type="checkbox" data-check-toggle-item-button="skill" data-display="table-cell" />
+                                </label>
+                                <label class="chckboxSwitch">
+                                  <span class="labelText">월별 MM 펼치기</span>
+                                  <input type="checkbox" data-check-toggle-item-button="mtm" data-display="table-cell" />
+                                </label>
+                              </div>
+                            </div>
+                            <div class="cmnHeaderSideArea">
+                              <div class="buttons sm">
+                                <div class="col">
+                                  <button type="button" class="button assistive outlined sm">행 추가</button>
+                                  <button type="button" class="button assistive outlined sm">행 삭제</button>
+                                  <button type="button" class="button assistive outlined sm">행 복사</button>
+                                </div>
+                                <div class="col">
+                                  <button type="button" class="button primary solid sm">권한 설정</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+
+                          <div class="tables tablesScrollX">
+                            <div class="nodataBox typeLoading">
+                              <div class="innerBody">
+                                <i class="spinner"></i>
+                                <span class="title">AI 추천</span>
+                                <div class="rotationMotionItem type1" data-loading-motion="rotaionMotion1">
+                                  <ul>
+                                    <li class="isIng">
+                                      <div class="inner">
+                                        <span class="rotatingText">생성형 AI 서비스를 시작하고 있어요</span>
+                                      </div>
+                                    </li>
+                                    <li class="isWait">
+                                      <div class="inner">
+                                        <span class="rotatingText">요청 조건을 분석하고 있어요</span>
+                                      </div>
+                                    </li>
+                                    <li class="isWait">
+                                      <div class="inner">
+                                        <span class="rotatingText">역할별로 인재를 찾고 있어요</span>
+                                      </div>
+                                    </li>
+                                    <li class="isWait">
+                                      <div class="inner">
+                                        <span class="rotatingText">검색을 진행 하고 있어요</span>
+                                      </div>
+                                    </li>
+                                    <li class="isWait">
+                                      <div class="inner">
+                                        <span class="rotatingText">AI 의견을 물어보고 있어요</span>
+                                      </div>
+                                    </li>
+                                    <li class="isWait">
+                                      <div class="inner">
+                                        <span class="rotatingText">AI 결과를 검토하고 있어요</span>
+                                      </div>
+                                    </li>
+                                    <li class="isWait">
+                                      <div class="inner">
+                                        <span class="rotatingText">추천 결과를 정리하고 있어요</span>
+                                      </div>
+                                    </li>
+                                  </ul>
+                                </div>
+                              </div>
+                            </div>
+                            <!-- //case / table : ai추천 loading -->
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- floatingArea -->
+                    <div class="floatingArea bottom">
+                      <!-- totalAmount : nodata -->
+                      <div class="totalAmount highlight">
+                        <div class="inner">
+                          <div class="cmnHeader">
+                            <div class="cmnHeaderTitleArea">
+                              <strong class="cmnHeaderTitle iconTitle iAmount">실투입 인건비</strong>
+                            </div>
+                            
+                            <div class="cmnHeaderSideArea">
+                              <span class="textNotify">이관 인건비, OT비는 포함되지 않은 금액입니다.</span>
+                              <div class="amounts">
+                                <div class="amount">
+                                  <span class="number mm">0MM</span>
+                                  <span class="fluctuation">(<span class="rateIndex">-</span>)</span>
+                                </div>
+                                <div class="amount">
+                                  <span class="number cost">0</span>
+                                  <span class="fluctuation">(<span class="rateIndex">-</span>)</span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //totalAmount : nodata -->
+                      
+                      <!-- noticeListArea -->
+                      <div class="noticeListArea">
+                        <div class="innerBody">
+                          <p class="textIcon ai iconPrimary2">해당 서비스는 생성형 <strong>AI를 활용하여 답변을 제공</strong>하며, 중요한 의사결정 시에는 반드시 내용을 확인해 주세요</p>
+                        </div>
+                      </div>
+                      <!-- //noticeListArea -->
+                    </div>
+                    <!-- //floatingArea -->
+                  </section>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+                
+              </div>
+            </div>
+            
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+
+<script>
+// onload
+window.addEventListener('DOMContentLoaded', () => {
+  // 
+  new rotationMotionItem('[data-loading-motion="rotaionMotion1"]', {
+    rotationTime: 2000,
+    animation: true,
+    animationDuration: 600,
+    loop: true,
+    persistFin: false,
+    visibleCount: 3
+  });
+});
+</script>
+</html>

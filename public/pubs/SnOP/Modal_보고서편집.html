@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+                본문
+                <div style="height: 2000px;"></div>
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+                <!-- ==============================
+                  #Modal 
+                    - .stack 내부 하단에 위치
+                    - modal open 시 배경 dimmed 처리됨
+                    - dimmed 영역은 화면 전체가 아니라, 본문 영역 (.stack) 에만 처리됨
+                    - modal size : xs, sm, md, lg, xl
+                    - aler size : xs (480px)
+                ============================== -->
+
+                <!-- modal : alert -->
+                <div class="dimmed">
+                  <div class="modal xl hgtLg">
+                    <div class="cmnHeader modalHeader">
+                      <div class="cmnHeaderTitleArea">
+                        <h1 class="cmnHeaderTitle">Ackerton Partners S&amp;OP 보고서</h1>
+                        <div class="itemGroupA">
+                          <span class="item"><strong>V10</strong></span>
+                          <span class="item"><strong>확정</strong></span>
+                        </div>
+                      </div>
+                      <div class="cmnHeaderSideArea">
+                        <div class="buttons">
+                          <button type="button" class="button iconOnly buttonClose">팝업 닫기</button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- modalBody : 본문 -->
+                    <div class="modalBody">
+                      <div class="section">
+                        <div class="editorWrapper">
+                          editor 영역
+                        </div>
+                      </div>
+                    </div>
+                    <!-- //modalBody : 본문 -->
+
+                    <div class="modalFooter">
+                      <div class="buttons">
+                        <button type="button" class="button assistive outlined xl">닫기</button>
+                        <button type="button" class="button primary solid xl">편집하기</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- //modal : alert -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+</html>

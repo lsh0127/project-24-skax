@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <title>Admin | AI SCM 퍼블리싱</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/globals.css"> 
+  <link rel="stylesheet" href="/assets/css/admin/globals_admin.css">
+  <script src="/assets/js/uiCommon.js"></script><!-- 개발에 반영 금지 / 퍼블리싱 ui 참고를 위한 파일 -->
+  <script src="/assets/js/menuListAdminAITeaming.js"></script><!-- 개발에 반영 금지 -->
+</head>
+<body>
+  <div class="viewportFill">
+    <div class="workspace">
+      <!-- layout : lnb -->
+      <aside class="aside lnb asideCollapsed" style="display: flex;">
+        <div class="lnbContainer">
+          <div class="lnbHeader">
+            <div class="lnbRow">
+              <h1 class="logo home"><button type="button" class="innerIcon buttonLogo"><span class="blind">Home</span></button></h1>
+              <button type="button" class="button iconOnly transparent buttonPanelToggle isClose toggleBtn" aria-label="사이드바 펼치기">사이드바 펼치기</button>
+            </div>
+          </div>
+          <div class="lnbBody">
+            <div class="lnbSection">//</div>
+          </div>
+          <div class="lnbFooter">
+            <div class="profileBlock">
+              <div class="userFamilyName" aria-hidden="true">
+                <span class="innerText">홍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- //layout : lnb -->
+
+      <!-- layout : main -->
+      <div class="mainColumn">
+        <div class="mainFrame">
+          <!-- root -->
+          <div class="root">
+            <div class="bodyPanel bodyPanelAdmin">
+              <div class="stack">
+
+                <!-- 본문 : 여기서부터 페이지 시작 -->
+
+                <!-- bodyContents -->
+                <div class="bodyContents">
+                  <div class="section">
+                    본문
+                  </div>
+                </div>
+                <!-- //bodyContents -->
+                
+                <!-- //본문 : 여기서부터 페이지 시작 -->
+
+                <!-- modal :  -->
+                <div class="dimmed">
+                  <div class="modal sm">
+                    <div class="cmnHeader modalHeader">
+                      <div class="cmnHeaderTitleArea">
+                        <h1 class="cmnHeaderTitle">정보주체</h1>
+                      </div>
+                      <div class="cmnHeaderSideArea">
+                        <div class="buttons">
+                          <button type="button" class="button iconOnly buttonClose">팝업 닫기</button>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <!-- modalBody : 본문 -->
+                    <div class="modalBody">
+                      <section class="section">
+                        <div class="tables caseAdmin caseAdminBoard">
+                          <!-- filterArea -->
+                          <div class="filterArea tableHeader">
+                            <div class="filterRow">
+                              <div class="filterMain">
+                                <div class="filterBox">
+                                  <span class="text ">2026.11.19 14:48:34 · 김관리 · 개인정보조회 로그</span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="filterRow">
+                              <div class="filterMain">
+                                <div class="filterBox">
+                                  <div class="fieldBox">
+                                    <div class="inputBox">
+                                      <input type="text" placeholder="이름 · 조직 · 사번으로 검색">
+                                      <button type="button" class="button iconOnly buttonClear">입력 삭제</button>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="filterBox">
+                                  <span class="text result">217명</span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- //filterArea -->
+
+                          <div class="tableBody round">
+                            <table class="table">
+                              <colgroup>
+                                <col class="cellNo">
+                                <col class="cellName">
+                                <col style="width: auto">
+                                <col class="cellEmpNum">
+                              </colgroup>
+                              <thead>
+                                <tr>
+                                  <th>No</th>
+                                  <th>이름</th>
+                                  <th>조직</th>
+                                  <th>사번</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <td>1</td>
+                                  <td>김수연</td>
+                                  <td class="tal">NOVA 개발3팀</td>
+                                  <td>20190207</td>
+                                </tr>
+                                <tr>
+                                  <td>2</td>
+                                  <td>김수연</td>
+                                  <td class="tal">NOVA 개발3팀 긴텍스트 긴텍스트</td>
+                                  <td>20190207</td>
+                                </tr>
+                                <tr>
+                                  <td>3</td>
+                                  <td>김수연</td>
+                                  <td class="tal">NOVA 개발3팀</td>
+                                  <td>20190207</td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+                      </section>
+                    </div>
+                    <!-- //modalBody : 본문 -->
+                    
+                  </div>
+                </div>
+                <!-- //modal :  -->
+                
+              </div>
+            </div>
+          </div>
+          <!-- //root -->
+        </div>
+      </div>
+      <!-- //layout : main -->
+    </div>
+  </div>
+</body>
+
+<script>
+  // onload
+  window.addEventListener('DOMContentLoaded', () => {
+    // Dropdown
+    Dropdown.initAll();
+  });
+</script>
+</html>
