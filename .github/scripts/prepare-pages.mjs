@@ -7,9 +7,6 @@ const outputDir = '_site';
 
 // GitHub 저장소 이름 자동 인식
 const repository = process.env.GITHUB_REPOSITORY;
-if (!repository) {
-  throw new Error('GITHUB_REPOSITORY 환경변수를 찾을 수 없습니다.');
-}
 const repoName = repository.split('/')[1];
 
 if (!fs.existsSync(sourceDir)) {
